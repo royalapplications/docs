@@ -19,7 +19,8 @@
         "files": ["images/**"]
       }
     ],
-    "dest": "../../.output/gh-pages/products",
+    "output": "../../.output/gh-pages",
+    "dest": "products",
     "globalMetadataFiles": [],
     "fileMetadataFiles": [],
     "template": ["default", "./templates/custom_default/"],

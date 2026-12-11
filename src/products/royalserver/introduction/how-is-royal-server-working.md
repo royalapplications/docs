@@ -11,7 +11,7 @@ For the Management Endpoint and Document Store components: Royal Server is based
 
 The Secure Gateway component is based on SSH standards.
 
-![](/r2023/images/RoyalServer/screenshot_howroyalserverworks.png)
+![](/products/images/RoyalServer/screenshot_howroyalserverworks.png)
 
 The basic flow of Management Endpoint connections is as follows: Client devices such as desktop computers running Royal TS/X or mobile devices running Royal TS for Android or iOS access Royal Server via HTTP/S (possibly using a VPN tunnel). Royal Server itself uses different technologies to communicate with the managed servers, depending on the [component](./what-are-royal-server-components.md) and module used. The Secure Gateway component uses a standards-based SSH connection.
 

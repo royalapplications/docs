@@ -4,7 +4,7 @@ name: Secure Gateway
 order: 7200
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_SecureGateway_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_SecureGateway_32.svg" class="icon-left icon-lg" alt="" />
 
 # Secure Gateway
 

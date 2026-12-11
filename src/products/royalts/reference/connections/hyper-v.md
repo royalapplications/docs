@@ -4,7 +4,7 @@ name: Hyper-V
 order: 9830
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/HyperV/SVG_PluginIcon_32.svg#img_header) Hyper-V
+# ![](/products/images/RoyalTS/Plugins/Connections/HyperV/SVG_PluginIcon_32.svg#img_header) Hyper-V
 
 The **Hyper-V** connection can be used to display Hyper-V guest instances from one or more computers and provide basic management tasks as well as the ability to connect to the Hyper-V guest instance console.
 
@@ -12,7 +12,7 @@ The **Hyper-V** connection can be used to display Hyper-V guest instances from o
 
 The **Hyper-V Dashboard** is shown in the **Dashboard** panel when you select a Hyper-V connection in the **Navigation** panel.
 
-![HyperV_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/HyperV/hyperv_dashboard.png)
+![HyperV_Dashboard](/products/images/RoyalTS/Plugins/Connections/HyperV/hyperv_dashboard.png)
 
 ## Dashboard Features
 
@@ -47,7 +47,7 @@ The Hyper-V Properties dialog is shown:
 - for an existing Hyper-V connection by selecting a Hyper-V connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple Hyper-V connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/HyperV/SVG_PluginIcon_32.svg#img_header) Hyper-V Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/HyperV/SVG_PluginIcon_32.svg#img_header) Hyper-V Properties
 
 The **Hyper-V** page allows you to configure basic connection settings.
 
@@ -67,7 +67,7 @@ Local resources, like audio, printers, clipboard, drives, USB devices, etc. can 
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/HyperV/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/HyperV/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 

@@ -4,7 +4,7 @@ name: Documents
 order: 7110
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_Document_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_Document_32.svg" class="icon-left icon-lg" alt="" />
 
 # Documents
 
@@ -41,7 +41,7 @@ When adding a new Document, you can specify the following:
   - Allow passwords in web page connections
 
 > [!NOTE]  
-> Detailed information on working with Lockdown Documents can be found at the [Royal TS Documentation](https://docs.royalapps.com/r2023/royalts/tutorials/working-with-lockdown-documents.html).
+> Detailed information on working with Lockdown Documents can be found at the [Royal TS Documentation](xref:royalts_tutorials_lockdown).
 
 ### Add an Existing Document
 
@@ -64,19 +64,19 @@ Click the **"Refresh"** button to refresh the list of Documents in the user inte
 
 ### Remove a Document
 
-In the Document grid click on the **"Delete"**-icon (<img src="/r2023/images/RoyalServer/Svg/SVG_ContextDelete_32.svg" class="icon-sm" alt="" />) on the Document you want to remove.
+In the Document grid click on the **"Delete"**-icon (<img src="/products/images/RoyalServer/Svg/SVG_ContextDelete_32.svg" class="icon-sm" alt="" />) on the Document you want to remove.
 
 When removing a Document, the Document is removed from the list of hosted Documents and it is moved in the _Deleted Documents_ subfolder of the Document Store root folder you have configured.
 
 ### View Settings of a Document
 
-In the Document grid click on the **"Information"**-icon (<img src="/r2023/images/RoyalServer/Svg/SVG_ContextInfo_32.svg" class="icon-sm" alt="" />) on the Document you want to view.
+In the Document grid click on the **"Information"**-icon (<img src="/products/images/RoyalServer/Svg/SVG_ContextInfo_32.svg" class="icon-sm" alt="" />) on the Document you want to view.
 
 This will open a dialog which displays the settings of the Document.
 
 ### Edit Access Rules
 
-In the Document grid click on the **"Access Rules**"-icon (<img src="/r2023/images/RoyalServer/Svg/SVG_ContextAcl_32.svg" class="icon-sm" alt="" />) on the Document you want to view.
+In the Document grid click on the **"Access Rules**"-icon (<img src="/products/images/RoyalServer/Svg/SVG_ContextAcl_32.svg" class="icon-sm" alt="" />) on the Document you want to view.
 
 This will open an additional grid which allows you to manage the access rules for the Document.
 

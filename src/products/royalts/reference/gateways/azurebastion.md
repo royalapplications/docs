@@ -4,7 +4,7 @@ name: Azure Bastion
 order: 9975
 ---
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageAzureBastionGateway_32.svg#img_header) Azure Bastion
+## ![](/products/images/RoyalTS/Application/SVG_PageAzureBastionGateway_32.svg#img_header) Azure Bastion
 
 Some connection types support connecting through a Azure Bastion Gatewway.
 
@@ -68,7 +68,7 @@ Optionally specify the resource group.
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Application/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 You can use this page to change advanced settings for the Azure Bastion Gateway.
 

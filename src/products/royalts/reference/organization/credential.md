@@ -4,7 +4,7 @@ name: Credential
 order: 9970
 ---
 
-# ![](/r2023/images/RoyalTS/Application/SVG_PageCredential_32.svg#img_header) Credential
+# ![](/products/images/RoyalTS/Application/SVG_PageCredential_32.svg#img_header) Credential
 
 **Credentials** are used to store username and password in a secure manner. By using and assigning credentials to connections, you can easily share your connections document while having all your credentials stored in a separate, private document.
 
@@ -49,7 +49,7 @@ Enter the password for the credential.
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageKeyFile_32.svg#img_header) Private Key File
+## ![](/products/images/RoyalTS/Application/SVG_PageKeyFile_32.svg#img_header) Private Key File
 
 The **Private Key File** tab page allows you to configure a path to a private key file and a passphrase. These settings are optional and only used by connection types supporting these settings (Terminal connections using SSH protocol, for example).
 
@@ -61,7 +61,7 @@ The path to the private key file.
 
 The passphrase used for the private key file.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_MFA_32.svg#img_header) MFA
+## ![](/products/images/RoyalTS/Application/SVG_MFA_32.svg#img_header) MFA
 
 This page allows you to configure MFA-related settings if your connection requires an MFA code. **TOTP** based MFA codes can also be created on demand. Royal TS can submit MFA codes automatically or use the **$MfaCode$** replacement token in some scenarios.
 

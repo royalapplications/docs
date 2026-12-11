@@ -1,4 +1,4 @@
-## ![](/r2023/images/RoyalTS/Application/SVG_PageDashboard_32.svg#img_header) Dashboard
+## ![](/products/images/RoyalTS/Application/SVG_PageDashboard_32.svg#img_header) Dashboard
 
 The **Dashboard** page allows you to setup the default dashboard behavior for this connection. Dashboards are updated when a selection has changed. By default, the dashboard tab is shown and activated for inactive connections.
 

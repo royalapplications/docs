@@ -4,7 +4,7 @@ name: VMware
 order: 9820
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/VMware/SVG_PluginIcon_32.svg#img_header) VMware
+# ![](/products/images/RoyalTS/Plugins/Connections/VMware/SVG_PluginIcon_32.svg#img_header) VMware
 
 The **VMware** connection displays virtual machines and ESXi hosts from one or more VMware endpoints. You can manage virtual machines, connect to their consoles, and control the SSH service on hosts.
 
@@ -42,7 +42,7 @@ The VMware Properties dialog is shown:
 - for an existing VMware connection by selecting a VMware connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple VMware connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/VMware/SVG_PluginIcon_32.svg#img_header) VMware Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/VMware/SVG_PluginIcon_32.svg#img_header) VMware Properties
 
 The **VMware** page allows you to configure basic connection settings.
 
@@ -63,7 +63,7 @@ If enabled, connection will succeed even when the certificate is invalid (expire
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/VMware/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/VMware/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 
@@ -90,7 +90,7 @@ If checked, vertical lines are shown in the grid.
 [!include[royalserver.md](~/royalts/_shared/royalserver.md)]
 [!include[securegateway.md](~/royalts/_shared/securegateway.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/VMware/SVG_PageDisplayOptions_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/VMware/SVG_PageDisplayOptions_32.svg#img_header) Advanced
 
 The **Advanced** page allows you to configure VMware connection settings such as port configuration or instance filtering.
 

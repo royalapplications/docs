@@ -4,7 +4,7 @@ name: External Application
 order: 9900
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PluginIcon_32.svg#img_header) External Application
+# ![](/products/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PluginIcon_32.svg#img_header) External Application
 
 The **External Application** connection can be used to integrate external applications (executables) into Royal TS.
 
@@ -15,7 +15,7 @@ The **External Application** connection can be used to integrate external applic
 
 The **External Application Dashboard** is shown in the **Dashboard** panel when you select an External Application connection in the **Navigation** panel. It can be configured to show windows of currently running processes. Use the **Connect (Ad Hoc)** button in the toolbar to create a new ad hoc external application connection based on the selection. You can move the resulting connection to your document by using drag & drop.
 
-![ExternalApp_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/ExternalApp/externalapp_dashboard.png)
+![ExternalApp_Dashboard](/products/images/RoyalTS/Plugins/Connections/ExternalApp/externalapp_dashboard.png)
 
 ## Dashboard Features
 
@@ -44,7 +44,7 @@ The External Application Properties dialog is shown:
 - for an existing External Application connection by selecting an External Application connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple External Application connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PluginIcon_32.svg#img_header) External Application Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PluginIcon_32.svg#img_header) External Application Properties
 
 The **Terminal Connection** page allows you to configure basic connection settings, such as host name and the connection type (Telnet, SSH or Serial Port).
 [!include[displayname.md](~/royalts/_shared/displayname.md)]
@@ -81,7 +81,7 @@ Specify the working directory.
 [!include[dashboard.md](~/royalts/_shared/dashboard.md)]
 [!include[securegateway.md](~/royalts/_shared/securegateway.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/ExternalApp/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 The **Advanced** page allows you to configure advanced external application settings.
 

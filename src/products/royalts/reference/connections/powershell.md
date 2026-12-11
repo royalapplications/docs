@@ -4,7 +4,7 @@ name: PowerShell Connection
 order: 9880
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PluginIcon_32.svg#img_header) PowerShell Connection
+# ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PluginIcon_32.svg#img_header) PowerShell Connection
 
 The **PowerShell Connection** can be used to execute a PowerShell command or script and display the output from one or more computers in a grid view or as text.
 
@@ -12,10 +12,10 @@ The **PowerShell Connection** can be used to execute a PowerShell command or scr
 
 The results of the **PowerShell** script is shown in the **Dashboard** panel when you select a PowerShell Connection in the **Navigation** panel.
 
-![PowerShell_Dashboard_01](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/powershell_dashboard_01.png)
+![PowerShell_Dashboard_01](/products/images/RoyalTS/Plugins/Connections/PowerShell/powershell_dashboard_01.png)
 
 The dashboard can also display the script output as text:
-![PowerShell_Dashboard_02](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/powershell_dashboard_02.png)
+![PowerShell_Dashboard_02](/products/images/RoyalTS/Plugins/Connections/PowerShell/powershell_dashboard_02.png)
 
 ## Dashboard Features
 
@@ -49,7 +49,7 @@ The PowerShell Connection Properties dialog is shown:
 - for an existing PowerShell Connection by selecting a PowerShell Connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple PowerShell Connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PluginIcon_32.svg#img_header) PowerShell Connection Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PluginIcon_32.svg#img_header) PowerShell Connection Properties
 
 The **PowerShell** page allows you to configure basic connection settings.
 
@@ -57,7 +57,7 @@ The **PowerShell** page allows you to configure basic connection settings.
 [!include[computername.md](~/royalts/_shared/computername.md)]
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PowerShellScript_32.svg#img_header) Script
+## ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PowerShellScript_32.svg#img_header) Script
 
 The **Script** page allows you to configure the PowerShell script and the parameters.
 
@@ -99,7 +99,7 @@ Maintain a list of parameters which should be passed on to the script.
 
 Click on the Test button and see if the script executes successfully. The Test tab will only show the result as text.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 
@@ -156,7 +156,7 @@ Select the font used for the terminal control.
 
 Select the font size used for the terminal control.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageColors_32.svg#img_header) Colors
+## ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageColors_32.svg#img_header) Colors
 
 The **Colors** page allows you to modify the text output color palette.
 
@@ -184,7 +184,7 @@ Configure the individual color values for all bright colors.
 [!include[dashboard.md](~/royalts/_shared/dashboard.md)]
 [!include[royalserver.md](~/royalts/_shared/royalserver.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/PowerShell/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 The **Advanced** page allows you to configure advanced PowerShell settings.
 

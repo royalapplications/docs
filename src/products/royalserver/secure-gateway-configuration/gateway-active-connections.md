@@ -4,7 +4,7 @@ name: Active Connections
 order: 7210
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_Tunnels_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_Tunnels_32.svg" class="icon-left icon-lg" alt="" />
 
 # Gateway Connections
 

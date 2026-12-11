@@ -4,7 +4,7 @@ name: Performance View
 order: 9890
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PluginIcon_32.svg#img_header) Performance View
+# ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PluginIcon_32.svg#img_header) Performance View
 
 The **Performance View** connection can be used to show real time performance counter data in Royal TS.
 
@@ -12,7 +12,7 @@ The **Performance View** connection can be used to show real time performance co
 
 The **Performance View Dashboard** is shown in the **Dashboard** panel when you select an Performance View connection in the **Navigation** panel. It can be configured to immediately show the performance data - without actually connecting to the session.
 
-![Performance_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/Performance/performance_dashboard.png)
+![Performance_Dashboard](/products/images/RoyalTS/Plugins/Connections/Performance/performance_dashboard.png)
 
 ## Dashboard Features
 
@@ -36,7 +36,7 @@ The Performance View Properties dialog is shown:
 - for an existing Performance View by selecting a Performance View and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple Performance Views were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PluginIcon_32.svg#img_header) Performance View Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PluginIcon_32.svg#img_header) Performance View Properties
 
 The **Performance View** page allows you to configure basic connection settings.
 
@@ -44,7 +44,7 @@ The **Performance View** page allows you to configure basic connection settings.
 [!include[computername.md](~/royalts/_shared/computername.md)]
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PageCounters_32.svg#img_header) Counters
+## ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PageCounters_32.svg#img_header) Counters
 
 The **Counters** page allows you to configure which performance counter(s) to collect and show.
 
@@ -75,7 +75,7 @@ Select from which computer the performance counter should be retrieved. The list
 
 Use the color column in the Counters list to change the color for each counter.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure captions and appearance settings.
 
@@ -131,7 +131,7 @@ Specify the minimum value of the vertical axis.
 
 Specify the maximum value on the vertical axis.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PageColors_32.svg#img_header) Colors
+## ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PageColors_32.svg#img_header) Colors
 
 The **Colors** page allows you to modify the chart colors used for the Performance View.
 
@@ -156,7 +156,7 @@ Specify the color for the time bar. The time bar is only shown when the chart is
 [!include[windowmode.md](~/royalts/_shared/windowmode.md)]
 [!include[dashboard.md](~/royalts/_shared/dashboard.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/Performance/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/Performance/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 The **Advanced** page allows you to configure advanced Performance View settings.
 

@@ -4,7 +4,7 @@ name: Terminal Services
 order: 9840
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PluginIcon_32.svg#img_header) Terminal Services
+# ![](/products/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PluginIcon_32.svg#img_header) Terminal Services
 
 The **Terminal Services** connection can be used to display terminal sessions from one or more computers and provide basic management tasks.
 
@@ -12,7 +12,7 @@ The **Terminal Services** connection can be used to display terminal sessions fr
 
 The **Terminal Services Dashboard** is shown in the **Dashboard** panel when you select a Terminal Services connection in the **Navigation** panel.
 
-![TerminalServices_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/TerminalServices/terminalservices_dashboard.png)
+![TerminalServices_Dashboard](/products/images/RoyalTS/Plugins/Connections/TerminalServices/terminalservices_dashboard.png)
 
 ## Dashboard Features
 
@@ -44,7 +44,7 @@ The Terminal Services Properties dialog is shown:
 - for an existing Terminal Services connection by selecting a Terminal Services connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple Terminal Services connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PluginIcon_32.svg#img_header) Terminal Services Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PluginIcon_32.svg#img_header) Terminal Services Properties
 
 The **Terminal Services** page allows you to configure basic connection settings.
 
@@ -52,7 +52,7 @@ The **Terminal Services** page allows you to configure basic connection settings
 [!include[computername.md](~/royalts/_shared/computername.md)]
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalServices/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 

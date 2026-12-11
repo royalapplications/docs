@@ -4,7 +4,7 @@ name: Security Configuration
 order: 7330
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_SecurityConfiguration_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_SecurityConfiguration_32.svg" class="icon-left icon-lg" alt="" />
 
 # Security Configuration
 

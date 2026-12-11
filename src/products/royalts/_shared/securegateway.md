@@ -1,4 +1,4 @@
-## ![](/r2023/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header) Secure Gateway
+## ![](/products/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header) Secure Gateway
 
 The **Secure Gateway** page allows you to configure a Secure Gateway object for supported connections or choose to use a Secure Gateway configuration from the parent folder.
 

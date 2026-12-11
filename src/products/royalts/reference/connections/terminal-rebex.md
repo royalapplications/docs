@@ -12,7 +12,7 @@ The **Terminal** connection based on Rebex can be used to connect to remote comp
 
 The **Terminal Dashboard** is shown in the **Dashboard** panel when you select a Terminal connection based on the Rebex plugin in the **Navigation** panel. The dashboard will show files with the extension .ans (ANSI recordings) and files with the extension .log. Logging and recording configuration can be found in [Logging](#logging).
 
-![Rebex_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/rebex_dashboard.png)
+![Rebex_Dashboard](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/rebex_dashboard.png)
 
 ## Dashboard Features
 
@@ -162,7 +162,7 @@ If checked, Royal TS will show a \* character at the end of the tab caption to i
 
 If checked, the tab caption of the background tab is rendered _italic_ when no data is received for a configured amount of seconds.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageColors_32.svg#img_header) Colors
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageColors_32.svg#img_header) Colors
 
 The **Colors** page allows you to modify the terminal palette, colors for different text styles, cursor appearance, and text highlighting rules. Existing connections retain their saved color scheme; no color-scheme migration is performed when a connection is opened or saved.
 
@@ -222,7 +222,7 @@ Enter a passphrase.
 [!include[securegateway.md](~/royalts/_shared/securegateway.md)]
 [!include[activeplugin.md](~/royalts/_shared/activeplugin.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 The **Advanced** page allows you to configure advanced Terminal settings.
 
@@ -327,7 +327,7 @@ Controls how text highlighting rules are applied by the Royal Terminal renderer.
 - **Real time**
 - **Disabled**
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageSecurity_32.svg#img_header) Security
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageSecurity_32.svg#img_header) Security
 
 The **Security** page allows you to adjust security settings and allowed algorithms.
 
@@ -369,7 +369,7 @@ Gets or sets a value indicating whether to enable strict key exchange extension 
 
 [!include[rebexciphers.md](~/royalts/_shared/rebexciphers.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageInput_32.svg#img_header) Input
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageInput_32.svg#img_header) Input
 
 The **Input** page allows you to configure keyboard behavior in the remote session.
 
@@ -460,7 +460,7 @@ If checked, line paste delay will be enabled. You can quickly enable or disable 
 
 The time span in ms between each line when pasted from the clipboard.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageSerial_32.svg#img_header) Serial Port
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageSerial_32.svg#img_header) Serial Port
 
 The **Serial Port** page allows you to configure the port settings to connect to devices using RS232.
 
@@ -503,7 +503,7 @@ Set the number of milliseconds before a time-out occurs when a read operation do
 
 Set the number of milliseconds before a time-out occurs when a write operation does not finish.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageProxy_32.svg#img_header) Proxy Settings
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageProxy_32.svg#img_header) Proxy Settings
 
 The **Proxy Settings** page allows you to configure a proxy server used to connect to the remote server.
 
@@ -527,7 +527,7 @@ Specify the proxy server port to use.
 
 [!include[credentialmodes.md](~/royalts/_shared/credentialmodes.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageLogging_32.svg#img_header) Logging
+## ![](/products/images/RoyalTS/Plugins/Connections/TerminalRebex/SVG_PageLogging_32.svg#img_header) Logging
 
 The **Logging** page allows you to configure ANSI session recordings and logging. Recordings as well as log files can be viewed using the Dashboard.
 

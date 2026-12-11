@@ -4,7 +4,7 @@ name: Service Configuration
 order: 7340
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_RoyalServer_32.svg" class="icon-left icon-lg">
+<img src="/products/images/RoyalServer/Svg/SVG_RoyalServer_32.svg" class="icon-left icon-lg">
 
 # Service Configuration
 

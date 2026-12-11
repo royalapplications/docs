@@ -4,7 +4,7 @@ name: Royal Server Modules
 order: 8000
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_Modules_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_Modules_32.svg" class="icon-left icon-lg" alt="" />
 
 # Royal Server Modules
 

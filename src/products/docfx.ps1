@@ -1,5 +1,4 @@
-param ([switch]$serve = $false)
-
+param ([switch]$serve, [int]$port = 8080)
 
 function Import-ModuleSafe([string] $name)
 {
@@ -11,31 +10,42 @@ function Import-ModuleSafe([string] $name)
     Import-Module $name
 }
 
-# 'npm init' might be necessary to use vscode integration
-
-Import-ModuleSafe 'powershell-yaml'
-Import-ModuleSafe 'docfx-toc-generator'
-
-$generator = Join-Path -Path $PSScriptRoot -ChildPath "docfx-toc-generator.ps1"
-
-. $generator
-
-Build-TocHereRecursive
-
-New-Item -ItemType Directory -Force ../../.output
-
-if (!(Test-Path ../../.output/gh-pages))  {
-  git clone https://github.com/royalapplications/docs.git ../../.output/gh-pages
-  Set-Location ../../.output/gh-pages
-  git checkout gh-pages
-}
-
-Set-Location $PSScriptRoot
-$docfxJson = Join-Path -Path $PSScriptRoot -ChildPath "docfx.json"
-docfx $docfxJson --logLevel=Warning
+$sourceRoot = Split-Path -Parent $PSScriptRoot
+$outputRoot = Join-Path (Split-Path -Parent $sourceRoot) '.output'
 
 if ($serve) {
-  $docfxJsonServe = Join-Path -Path $PSScriptRoot -ChildPath "docfx-serve.json"
-  Write-Host "The root is $PSScriptRoot"
-  docfx $docfxJsonServe --serve
+  $siteRoot = Join-Path $outputRoot 'preview'
+} else {
+  $siteRoot = Join-Path $outputRoot 'gh-pages'
+  Import-ModuleSafe 'powershell-yaml'
+  Import-ModuleSafe 'docfx-toc-generator'
+
+  $generator = Join-Path $PSScriptRoot 'docfx-toc-generator.ps1'
+  . $generator
+
+  Push-Location $PSScriptRoot
+  try {
+    Build-TocHereRecursive
+  } finally {
+    Pop-Location
+  }
+
+  if (!(Test-Path -LiteralPath $siteRoot)) {
+    New-Item -ItemType Directory -Force -Path $outputRoot | Out-Null
+    git clone --branch gh-pages https://github.com/royalapplications/docs.git $siteRoot
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+  }
+}
+
+foreach ($version in 'products', 'r2023', 'r2021') {
+  $versionConfig = Join-Path $sourceRoot "$version/docfx.json"
+  docfx build $versionConfig --output $siteRoot --logLevel=Warning
+  if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+
+Copy-Item -LiteralPath (Join-Path $sourceRoot 'index.html') -Destination $siteRoot -ErrorAction Stop
+
+if ($serve) {
+  docfx serve $siteRoot --hostname localhost --port $port
+  exit $LASTEXITCODE
 }

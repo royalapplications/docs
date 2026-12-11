@@ -4,7 +4,7 @@ name: Options
 order: 1000
 ---
 
-# ![](/r2023/images/RoyalTS/Application/SVG_ApplicationOptions_32.svg#img_header)Options
+# ![](/products/images/RoyalTS/Application/SVG_ApplicationOptions_32.svg#img_header)Options
 
 The Options dialog allows you to set application settings, manage your license and manage the deleted objects in the Application document.
 
@@ -14,7 +14,7 @@ The Options dialog allows you to set application settings, manage your license a
 - In the **Navigation** panel, select the **Application** document and click on **Properties**.
 - On the **View** tab, click on **Options**.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ApplicationCrown_32.svg#img_header) General
+## ![](/products/images/RoyalTS/Application/SVG_ApplicationCrown_32.svg#img_header) General
 
 ### Start and Exit
 
@@ -134,7 +134,7 @@ Click this button to open the file location of the configuration file.
 > [!NOTE]
 > The default path %APPDATA%\code4ward can be changed in the RoyalTS.exe.config file (which is located in the Royal TS installation folder). This can be useful if you want to make Royal TS portable and start it from a USB memory stick.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageLicense_32.svg#img_header) License
+## ![](/products/images/RoyalTS/Application/SVG_PageLicense_32.svg#img_header) License
 
 The License page allows you to manage or reset your Royal TS license.
 
@@ -153,9 +153,9 @@ Enter the exact "License Key" text from the email you received after purchasing 
 Click to reset your Royal TS license and revert to limited Shareware mode.  
 For more information about the Shareware mode, read the section Shareware Information.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageSecurity_32.svg#img_header) Security
+## ![](/products/images/RoyalTS/Application/SVG_PageSecurity_32.svg#img_header) Security
 
-### ![](/r2023/images/RoyalTS/Application/SVG_PageEncryption_32.svg#img_header) Encryption
+### ![](/products/images/RoyalTS/Application/SVG_PageEncryption_32.svg#img_header) Encryption
 
 If you want to store your credentials and passwords in the current document, it's recommended to provide an encryption password. Royal TS will prompt for this password when you open the document.
 
@@ -178,7 +178,7 @@ Confirm your password.
 
 Read more about Security and Encryption in Royal TS [here](xref:royalts_intro_security).
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageRoyalPasswords_32.svg#img_header) Browser Extensions
+## ![](/products/images/RoyalTS/Application/SVG_PageRoyalPasswords_32.svg#img_header) Browser Extensions
 
 The **Browser Extensions** page allows you to configure setting used for communication between Royal TS and the browser extensions. Royal TS allows you to access credentials from your documents in your web browser.
 
@@ -202,7 +202,7 @@ Number of minutes after re-authentication is necessary in the browser extension.
 
 Click to reset all trusted browser extensions. Royal TS will prompt for each extension again upon access.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageDeletedObjects_32.svg#img_header) Deleted Objects
+## ![](/products/images/RoyalTS/Application/SVG_PageDeletedObjects_32.svg#img_header) Deleted Objects
 
 The **Deleted Objects** page allows you to configure the retention (in days) for deleted objects, recover deleted objects and purge all deleted objects permanently.
 
@@ -214,7 +214,7 @@ Specify the number of days you want to keep deleted objects in your documents.
 
 Select one or more deleted objects from the list and click on the Recover button. After clicking the Recover button you will be asked to specify the new destination folder for the recovered objects. You cannot recover deleted folders.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageUserInterface_32.svg#img_header) User Interface
+## ![](/products/images/RoyalTS/Application/SVG_PageUserInterface_32.svg#img_header) User Interface
 
 The **User Interface** page allows you to modify the Royal TS user interface.
 
@@ -400,7 +400,7 @@ Both fields remain editable regardless of the popup's selected categories. Click
 > [!NOTE]
 > You can save valid character preferences even if the popup's current category settings leave no characters available. Enable another category or change the exclusions before generating a password.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_SkinsColorScheme_32.svg#img_header) Appearance
+## ![](/products/images/RoyalTS/Application/SVG_SkinsColorScheme_32.svg#img_header) Appearance
 
 The **Appearance** page allows you to adjust the color scheme.
 
@@ -431,7 +431,7 @@ This setting affects the _Primary Background_ and _Foreground Colors_. When set 
 
 The various Color Settings allow you to adjust the look of Royal TS even further.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageMouseEvents_32.svg#img_header) Behavior
+## ![](/products/images/RoyalTS/Application/SVG_PageMouseEvents_32.svg#img_header) Behavior
 
 The **Behavior** page allows you to configure the default behavior of connections, tabs and when the mouse is used.
 
@@ -560,17 +560,17 @@ Use Overrides to apply personal settings before establishing a connection. Confi
 - Apply while holding the Ctrl key
 - Always apply, except when holding the Ctrl key
 
-## ![](/r2023/images/RoyalTS/Application/SVG_AddGeneralCustomize_32.svg#img_header) Customize Add Menu
+## ![](/products/images/RoyalTS/Application/SVG_AddGeneralCustomize_32.svg#img_header) Customize Add Menu
 
 The **Customize Add Menu** page allows you to configure which object types to show in the Add... menu.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageKeyboard_32.svg#img_header) Keyboard Shortcuts
+## ![](/products/images/RoyalTS/Application/SVG_PageKeyboard_32.svg#img_header) Keyboard Shortcuts
 
 The **Keyboard Shortcuts** page allows you to configure keyboard shortcuts to commands or custom context commands.
 
 See also [Commands](xref:royalts_ui_commands#-keyboard-shortcuts).
 
-## ![](/r2023/images/RoyalTS/Application/SVG_Notifications_32.svg#img_header) Notifications
+## ![](/products/images/RoyalTS/Application/SVG_Notifications_32.svg#img_header) Notifications
 
 The **Notifications** page allows you to configure the actions in Royal TS which can show Windows notifications.
 
@@ -586,7 +586,7 @@ If enabled, connection activities may show a Windows notification.
 
 If enabled, plugins may show a Windows notification.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_EditSort_32.svg#img_header) Default Sort Settings
+## ![](/products/images/RoyalTS/Application/SVG_EditSort_32.svg#img_header) Default Sort Settings
 
 The **Default Sort Settings** page allows you to configure the default sort criteria when you click the Sort command on the Home or Edit tab in the Move & Sort group.
 
@@ -596,7 +596,7 @@ Specify up to 3 sort criteria to sort your connections. Each sort criteria allow
 
 If checked, all subfolders are sorted as well when you click the Sort command.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ActionSaveScreenshot_32.svg#img_header) Screenshots
+## ![](/products/images/RoyalTS/Application/SVG_ActionSaveScreenshot_32.svg#img_header) Screenshots
 
 The **Screenshots** page allows you to configure where and how Royal TS stores screenshots. The screenshot file format is PNG and the name is automatically generated based on the current date and time and the connection name. By default, screenshots are saved in the user's Picture folder in the directory "Royal TS".
 
@@ -612,7 +612,7 @@ Check to specify a custom folder where Royal TS saves all the screenshots.
 
 Check this option to limit the screenshot size and ensure not to exceed the number of pixels in width or height.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageTabScan_32.svg#img_header) Tab Scan
+## ![](/products/images/RoyalTS/Application/SVG_PageTabScan_32.svg#img_header) Tab Scan
 
 The **Tab Scan** page allows you to configure automatic scanning through all open tabs. Tab scanning can be switched on and off using the View tab on the ribbon or the command line.
 
@@ -620,7 +620,7 @@ The **Tab Scan** page allows you to configure automatic scanning through all ope
 
 The number of seconds each tab page should be shown before Royal TS will select the next one.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ApplicationLog_32.svg#img_header) Logging
+## ![](/products/images/RoyalTS/Application/SVG_ApplicationLog_32.svg#img_header) Logging
 
 The **Logging** page allows you to configure how Royal TS keeps records of user activity, error and debug information.
 
@@ -709,7 +709,7 @@ Here is an example to send log entries to a syslog server:
 > [!Important]
 > Any configuration specified in the **Advanced** text box will override the UI configuration.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageTroubleshooting_32.svg#img_header) Troubleshooting
+## ![](/products/images/RoyalTS/Application/SVG_PageTroubleshooting_32.svg#img_header) Troubleshooting
 
 The **Troubleshooting** page allows you to specify your contact information that will be appended to the error reports by Royal TS and also lets you reset application settings.
 
@@ -747,7 +747,7 @@ The recent files and folder list in the backstage view/application menu will be 
 
 All the above settings as well as all options are reset.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header) Proxy Server
+## ![](/products/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header) Proxy Server
 
 The **Proxy Server** page allows you to enable online communication for Royal TS through a proxy server with optional authentication.
 
@@ -774,7 +774,7 @@ Provide a password if your proxy needs authentication. Leave blank if you do not
 > [!Important]
 > It's strongly recommended to encrypt and password protect your Application document if you need to enter a proxy username and password.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ScriptPaths_32.svg#img_header) Script Interpreter
+## ![](/products/images/RoyalTS/Application/SVG_ScriptPaths_32.svg#img_header) Script Interpreter
 
 To use the dynamic folder or dynamic credential feature, scripts must be executed on your system. Configure the path to the script interpreter executables for each supported scripting language.
 
@@ -797,7 +797,7 @@ Specify additional arguments to be passed on to the script interpreter.
 
 If checked the -noprofile parameter will be used.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_DynamicFolderClosed_32.svg#img_header) Debugging
+## ![](/products/images/RoyalTS/Application/SVG_DynamicFolderClosed_32.svg#img_header) Debugging
 
 If checked, additional log entries are written.
 
@@ -807,6 +807,6 @@ When debug logging is enabled, additional log entries will be generated when exe
 
 [!include[notes.md](~/royalts/_shared/notes.md)]
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header) Custom Field Labels
+## ![](/products/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header) Custom Field Labels
 
 The **Custom Field Label** page allows you to enter labels used for the Custom Fields in other objects. The custom field labels are also shown in the **Folder Dashboard** views as well as in the **Properties** panel.

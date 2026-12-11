@@ -4,7 +4,7 @@ name: Windows Events View
 order: 9870
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PluginIcon_32.svg#img_header) Windows Events View
+# ![](/products/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PluginIcon_32.svg#img_header) Windows Events View
 
 The **Windows Events View** can be used to display Windows Events from one or more computers using custom query filters.
 
@@ -12,7 +12,7 @@ The **Windows Events View** can be used to display Windows Events from one or mo
 
 The **Windows Events View** is shown in the **Dashboard** panel when you select a Windows Events View in the **Navigation** panel.
 
-![WindowsEvents_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/WindowsEvents/windowsevents_dashboard.png)
+![WindowsEvents_Dashboard](/products/images/RoyalTS/Plugins/Connections/WindowsEvents/windowsevents_dashboard.png)
 
 ## Dashboard Features
 
@@ -42,7 +42,7 @@ The Windows Events View Properties dialog is shown:
 - for an existing Windows Events View by selecting a Windows Events View and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple Windows Events Views were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PluginIcon_32.svg#img_header) Windows Events Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PluginIcon_32.svg#img_header) Windows Events Properties
 
 The **Windows Events** page allows you to configure basic connection settings.
 
@@ -55,7 +55,7 @@ If checked, Royal TS uses CIM to access the computer.
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 
@@ -83,7 +83,7 @@ If checked, horizontal lines are shown in the grid.
 
 If checked, vertical lines are shown in the grid.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_ViewFilter_32.svg#img_header) Filter
+## ![](/products/images/RoyalTS/Plugins/Connections/WindowsEvents/SVG_ViewFilter_32.svg#img_header) Filter
 
 The **Filter** page allows you to configure basic filtering or an advanced WMI query filter.
 

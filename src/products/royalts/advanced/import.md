@@ -4,13 +4,13 @@ name: Import Data
 order: 10600
 ---
 
-# ![](/r2023/images/RoyalTS/Application/SVG_FileImport_32.svg#img_header)Import Data
+# ![](/products/images/RoyalTS/Application/SVG_FileImport_32.svg#img_header)Import Data
 
 To import the content of a different file format the following examples will only work if you created a new document or opened an existing one.
 
 An alternative to import external data is to just open a different file as a document using the **Open** command. Most of the file formats below support the **Open** command to convert the file to a Royal TS document. Make sure you select the correct file type filter in the **Open File** dialog.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/RoyalTSLegacy/SVG_FileIconRTSX_32.svg#img_header)Import Royal TS 1.x Documents (.rts)
+## ![](/products/images/RoyalTS/Plugins/Import/RoyalTSLegacy/SVG_FileIconRTSX_32.svg#img_header)Import Royal TS 1.x Documents (.rts)
 
 Royal TS allows you to import your Royal TS V1.x files into an existing Royal TS document or convert your Royal TS V1.x into a new Royal TS document.
 
@@ -35,7 +35,7 @@ Royal TS allows you to import your Royal TS V1.x files into an existing Royal TS
 
 The selected Royal TS 1.x file appears in the **Navigation** panel and can be saved as a new Royal TS document to finish the conversion.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/MsRdp/SVG_FileIconRDP_32.svg#img_header)Import Remote Desktop Files (.rdp and .rdpw)
+## ![](/products/images/RoyalTS/Plugins/Import/MsRdp/SVG_FileIconRDP_32.svg#img_header)Import Remote Desktop Files (.rdp and .rdpw)
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the **Import** group, click on **Remote Desktop Files (.rdp, .rdpw)**.
@@ -63,7 +63,7 @@ Token-bearing `.rdp` files follow the same direct-open behavior and connect usin
 > [!Note]
 > Royal TS also handles `.rdpw` files when they are opened directly. You can use **Open with...** in Windows Explorer to associate `.rdp` or `.rdpw` files with Royal TS manually.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/Csv/SVG_PluginIcon_32.svg#img_header)Import from CSV File
+## ![](/products/images/RoyalTS/Plugins/Import/Csv/SVG_PluginIcon_32.svg#img_header)Import from CSV File
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the Import group, click on **Comma Separated File (.csv)**.
@@ -92,7 +92,7 @@ Token-bearing `.rdp` files follow the same direct-open behavior and connect usin
 - Adapt the default settings of your connection type to import before you start the import. All properties without a mapping will be set to the value of the default setting.
 - Apply static values for all imported connections. For example, add a mapping for **SmartReconnect** and instead of using a column header from the .csv file, type **true** to activate this setting on all imported **Remote Desktop** connections.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/DynamicFolder/SVG_PluginIcon_32.svg#img_header)Import Dynamic Folder
+## ![](/products/images/RoyalTS/Plugins/Import/DynamicFolder/SVG_PluginIcon_32.svg#img_header)Import Dynamic Folder
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the **Import** group, click on **Dynamic Folder File (.rdfe)**.
@@ -105,28 +105,28 @@ Token-bearing `.rdp` files follow the same direct-open behavior and connect usin
 3. Pick a .rjson file to import.
 4. Click on **Open** to start the import. -->
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/mRemote/SVG_FileIconmRemote_32.svg#img_header)Import mRemote File
+## ![](/products/images/RoyalTS/Plugins/Import/mRemote/SVG_FileIconmRemote_32.svg#img_header)Import mRemote File
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the **Import** group, click on **More -> mRemote File (.xml)**.
 3. Pick a mRemote file to import.
 4. Click on **Open** to start the import.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/MsRdcm/SVG_FileIconRDCM_32.svg#img_header)Import RDG File
+## ![](/products/images/RoyalTS/Plugins/Import/MsRdcm/SVG_FileIconRDCM_32.svg#img_header)Import RDG File
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the **Import** group, click on **More -> Remote Desktop Connection Manager File (.rdg)**.
 3. Pick a .rdg file to import.
 4. Click on **Open** to start the import.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/RemoteDesktopManager/SVG_FileIconRDM_32.svg#img_header)Import RDM File
+## ![](/products/images/RoyalTS/Plugins/Import/RemoteDesktopManager/SVG_FileIconRDM_32.svg#img_header)Import RDM File
 
 1. In the **Navigation** panel, select a document or folder.
 2. On the **Data** tab, in the **Import** group, click on **More -> Remote Desktop Manager File (.rdm)**.
 3. Pick a .rdm file to import.
 4. Click on **Open** to start the import.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/KeePass/SVG_FileIconKeePass_32.svg#img_header)Import KeePass V2 File
+## ![](/products/images/RoyalTS/Plugins/Import/KeePass/SVG_FileIconKeePass_32.svg#img_header)Import KeePass V2 File
 
 1. In the Navigation panel, select a document or folder.
 2. On the Data tab, in the Import group, click on More -> KeePass V2.x File (.kdbx).
@@ -148,7 +148,7 @@ When you import a KeePass file or open a KeePass file for the first time, Royal 
 5. Enter the new path to the executable in the KeePass Executable Path text box.
 6. Click **OK** to save the new settings and close the dialog.
 
-## ![](/r2023/images/RoyalTS/Plugins/Import/LastPass/SVG_LastPass_32.svg#img_header)Open a LastPass Vault
+## ![](/products/images/RoyalTS/Plugins/Import/LastPass/SVG_LastPass_32.svg#img_header)Open a LastPass Vault
 
 The following example assumes that you've already have a LastPass account with credentials:
 

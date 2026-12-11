@@ -4,7 +4,7 @@ name: Permissions
 order: 9030
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_Security-Ok_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_Security-Ok_32.svg" class="icon-left icon-lg" alt="" />
 
 # Permissions
 

@@ -1,4 +1,4 @@
-## ![](/r2023/images/RoyalTS/Application/SVG_PageNotes_32.svg#img_header) Notes
+## ![](/products/images/RoyalTS/Application/SVG_PageNotes_32.svg#img_header) Notes
 
 The **Notes** page allows you to enter notes for the selected object with HTML formatting, links and embedded images. You can also configure the notes to be inherited from the parent folder.
 

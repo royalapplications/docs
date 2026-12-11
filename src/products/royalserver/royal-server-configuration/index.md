@@ -4,7 +4,7 @@ name: Management Endpoint
 order: 7300
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_RoyalServer_32.svg" class="icon-left icon-lg">
+<img src="/products/images/RoyalServer/Svg/SVG_RoyalServer_32.svg" class="icon-left icon-lg">
 
 # Royal Server Management Endpoint
 

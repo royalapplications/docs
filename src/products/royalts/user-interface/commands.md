@@ -8,7 +8,7 @@ order: 9980
 
 Whenever you click on a button on the ribbon or execute a context menu item, the corresponding Royal TS command is executed. All available commands from the application itself and from each plugin are centrally registered and can be invoked in different ways. You can execute commands using the Command Palette we introduced in Royal TS V6 or you can execute a command by a keyboard shortcut - which you can also customize.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ActionCommandPalette_32.svg#img_header) Command Palette
+## ![](/products/images/RoyalTS/Application/SVG_ActionCommandPalette_32.svg#img_header) Command Palette
 
 The **Command Palette** is designed to enable you to control as much as possible using the keyboard instead of mouse-point-and-clicking. To invoke the command palette, use the keyboard shortcut 'CTRL + WIN + .' or simply click the command palette command on the **Home** ribbon tab in the **Actions** group.
 
@@ -38,11 +38,11 @@ A simple command can be executed without any further context information. For ex
 
 There are many commnds which require some sort of context in order to execute them. For example, if you want to execute the **Connect** command, you need to specify which connection you want to connect to. In case you already selected a valid item, it will appear on top of the context list. Once you selected for which context you want to execute the command, press _ENTER_. Another situation you can run into is when a command doesn't have a valid context. For example: invoking a **Disconnect** command doesn't make much sense if no connections are connected. In this case, selecting the command will show an indicator that there's no context available.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_ActionContextPalette_32.svg#img_header) Global Search
+## ![](/products/images/RoyalTS/Application/SVG_ActionContextPalette_32.svg#img_header) Global Search
 
 The **Global Search** works very similar as the **Command Palette** but 'the other way around'. Invoking the global search allows you to quickly search all objects in all your open documents. You can search by name using 'fuzzy search', the description field or by URI. Keybard navigation is works and behaves the same way as in the command palette. Once you have one or more objects selected, press the _ENTER_ key to move to the next screen where you can choose which command you want to execute for the selected objects.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageKeyboard_32.svg#img_header) Keyboard Shortcuts
+## ![](/products/images/RoyalTS/Application/SVG_PageKeyboard_32.svg#img_header) Keyboard Shortcuts
 
 In Royal TS V6 or later, you assign or edit keyboard shortcuts to commands via View -> Options -> [Keyboard Shortcuts](xref:royalts_reference_options#-keyboard-shortcuts). When you select a command, click on the **Edit** button to assign or edit a keyboard shortcut. Click on the **Remove** button to delete a keyboard shortcut.
 

@@ -4,7 +4,7 @@ name: Multi Factor User Store
 order: 9040
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_Permissions_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_Permissions_32.svg" class="icon-left icon-lg" alt="" />
 
 # Multi Factor User Store
 

@@ -4,7 +4,7 @@ name: TeamViewer
 order: 9910
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/TeamViewer/SVG_PluginIcon_32.svg#img_header) TeamViewer
+# ![](/products/images/RoyalTS/Plugins/Connections/TeamViewer/SVG_PluginIcon_32.svg#img_header) TeamViewer
 
 The **TeamViewer** connection can be used to connect to remote computers using [TeamViewer](https://www.teamviewer.com/).
 
@@ -33,7 +33,7 @@ The TeamViewer Properties dialog is shown:
 - for an existing TeamViewer connection by selecting a TeamViewer connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple TeamViewer connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/TeamViewer/SVG_PluginIcon_32.svg#img_header) TeamViewer Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/TeamViewer/SVG_PluginIcon_32.svg#img_header) TeamViewer Properties
 
 [!include[displayname.md](~/royalts/_shared/displayname.md)]
 

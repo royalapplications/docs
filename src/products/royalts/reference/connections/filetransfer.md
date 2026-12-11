@@ -4,7 +4,7 @@ name: File Transfer
 order: 9940
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PluginIcon_32.svg#img_header) File Transfer
+# ![](/products/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PluginIcon_32.svg#img_header) File Transfer
 
 The **File Transfer** connection allows you to browse and transfer files on FTP, SFTP, SCP and S3 file servers.
 
@@ -32,7 +32,7 @@ The File Transfer connection Properties dialog is shown:
 - for an existing File Transfer connection by selecting a File Transfer connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple File Transfer connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PluginIcon_32.svg#img_header) File Transfer Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PluginIcon_32.svg#img_header) File Transfer Properties
 
 The **File Transfer** page allows you to configure basic connection settings including the connection type and port.
 
@@ -65,7 +65,7 @@ Specify the TCP port for the File Transfer connection. The default port for FTP 
 [!include[windowmode.md](~/royalts/_shared/windowmode.md)]
 [!include[securegateway.md](~/royalts/_shared/securegateway.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_Tools_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_Tools_32.svg#img_header) Advanced
 
 On the **Advanced** page you can tweak advanced file transfer settings like passive mode for FTP connection and whether or not to use large buffers for file transfers.
 
@@ -167,7 +167,7 @@ The following transfer modes are available:
 
 If checked, passive mode is used for FTP file transfers.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PageSecurity_32.svg#img_header) Security
+## ![](/products/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_PageSecurity_32.svg#img_header) Security
 
 The **Security** page allows you to adjust security settings and allowed algorithms.
 
@@ -199,7 +199,7 @@ Gets or sets a value indicating whether to enable strict key exchange extension 
 
 [!include[rebexciphers.md](~/royalts/_shared/rebexciphers.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_Proxy_32.svg#img_header) Proxy Settings
+## ![](/products/images/RoyalTS/Plugins/Connections/FileTransfer/SVG_Proxy_32.svg#img_header) Proxy Settings
 
 The **Proxy Settings** page allows you to configure a proxy server used to connect to the remote server.
 

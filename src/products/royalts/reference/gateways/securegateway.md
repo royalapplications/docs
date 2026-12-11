@@ -4,7 +4,7 @@ name: Secure Gateway
 order: 9980
 ---
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header) Secure Gateway
+## ![](/products/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header) Secure Gateway
 
 Some connection types support connecting through a Secure Gateway.
 
@@ -42,7 +42,7 @@ Click to test the Secure Gateway connectivity.
 
 [!include[credentials.md](~/royalts/_shared/credentials.md)]
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageSecurity_32.svg#img_header) Security
+## ![](/products/images/RoyalTS/Application/SVG_PageSecurity_32.svg#img_header) Security
 
 The **Security** page allows you to adjust security settings and allowed algorithms.
 

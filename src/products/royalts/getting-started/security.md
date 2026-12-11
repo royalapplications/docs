@@ -23,13 +23,13 @@ Royal TS also features password strength indicators wherever passwords are used.
 
 Whenever you enter a password in Royal TS, you get immediately a sense how secure your password is:
 
-![](/r2023/images/RoyalTS/GettingStarted/Security_01.png)
+![](/products/images/RoyalTS/GettingStarted/security_01.png)
 
 ## Password Generator
 
 Royal TS includes a password generator in the menu of password fields:
 
-![](/r2023/images/RoyalTS/GettingStarted/Security_02.png)
+![](/products/images/RoyalTS/GettingStarted/security_02.png)
 
 Use the popup to set a length of 4–50 characters and choose whether to include uppercase letters, digits and symbols, or avoid ambiguous characters. Changing a generator setting generates a new password. These settings are remembered globally. Opening the popup preserves the current password.
 

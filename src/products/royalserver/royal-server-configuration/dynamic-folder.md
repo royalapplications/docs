@@ -4,7 +4,7 @@ name: Dynamic Folder
 order: 7320
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_DynamicFolder_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_DynamicFolder_32.svg" class="icon-left icon-lg" alt="" />
 
 # Dynamic Folder
 
@@ -15,7 +15,7 @@ The Dynamic Folder Configuration panel displays and changes the configuration of
 Dynamic Folders enable Royal TS/X clients to create a dynamic navigation tree based on the result of a script. Royal Server is capable of executing these scripts and return back the information for Royal TS/X.
 
 > [!NOTE]
-> For detailed information about Dynamic Folders and how they can be used, please refer to the [Dynamic Folder documentation of Royal TS/X](https://docs.royalapps.com/r2023/royalts/reference/).
+> For detailed information about Dynamic Folders and how they can be used, please refer to the [Dynamic Folder documentation of Royal TS/X](xref:royalts_reference).
 
 In The Royal Server Console Navigation Bar, click on the **Royal Server** group and then on the **Dynamic Folder** entry.
 

@@ -12,7 +12,7 @@ The **Remote Desktop** connection _(based on FreeRDP)_ can be used to connect to
 
 The **Remote Desktop Dashboard** is shown in the **Dashboard** panel when you select a Remote Desktop connection in the **Navigation** panel. Depending on the Hyper-V configuration of your connection you will either see the **Hyper-V** dashboard pane, the **Sessions** dashboard pane, or both.
 
-![RemoteDesktop_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/remotedesktop_dashboard.png)
+![RemoteDesktop_Dashboard](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/remotedesktop_dashboard.png)
 
 ## Hyper-V Features
 
@@ -109,7 +109,7 @@ The Remote Desktop Properties dialog is shown:
 - as a bulk-edit dialog when multiple Remote Desktop connections were selected in the **Folder / Document Dashboard** and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked.  
   See also: [Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PluginIconConnectionInactive_32.svg#img_header) Remote Desktop Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PluginIconConnectionInactive_32.svg#img_header) Remote Desktop Properties
 
 [!include[displayname.md](~/royalts/_shared/displayname.md)]
 [!include[computername.md](~/royalts/_shared/computername.md)]
@@ -125,7 +125,7 @@ Similar to the /console or /admin switch from the original terminal services cli
 [!include[description.md](~/royalts/_shared/description.md)]
 [!include[macaddress.md](~/royalts/_shared/macaddress.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 #### Color Depth
 
@@ -182,7 +182,7 @@ If checked, Royal TS will also use the configured credentials to retrieve the da
 [!include[securegateway.md](~/royalts/_shared/securegateway.md)]
 [!include[activeplugin.md](~/royalts/_shared/activeplugin.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageAdvanced_32.svg#img_header) Advanced
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageAdvanced_32.svg#img_header) Advanced
 
 ### Authentication
 
@@ -267,7 +267,7 @@ Specify the number of reconnect attempts during automatic reconnection. Set the 
 
 Specifies the load balancing cookie that will be placed in the X.224 Connection Request packet.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageRDSGateway_32.svg#img_header) Remote Desktop Gateway
+## ![](/products/images/RoyalTS/Application/SVG_PageRDSGateway_32.svg#img_header) Remote Desktop Gateway
 
 The **Remote Desktop Gateway** page allows you to setup your connection to use a Remote Desktop Gateway.
 
@@ -336,7 +336,7 @@ Specify the Logon Method for the gateway server.
 > This makes sharing files across team members very easy while keeping credentials safe.
 > See Work with [Personal Credentials in a Shared Document](xref:royalts_tutorials_credentials#working-with-personal-credentials-and-a-shared-document) for more information.
 
-## ![](/r2023/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header) Proxy Settings
+## ![](/products/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header) Proxy Settings
 
 The **Proxy Settings** page allows you to configure a proxy server used for the Remote Desktop connection.
 
@@ -360,7 +360,7 @@ Specify the proxy server port to use.
 
 [!include[credentialmodes.md](~/royalts/_shared/credentialmodes.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageHyperV_32.svg#img_header) Hyper-V
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageHyperV_32.svg#img_header) Hyper-V
 
 The **Hyper-V** page allows you to setup your connection as a Hyper-V host to display the Hyper-V management in the Dashboard and optionally allows you to configure a target instance you want to connect to by default.
 
@@ -390,7 +390,7 @@ Enter an instance ID (GUID) or click on the browse button (...) on the right to 
 > [!Note]
 > Instance browsing relies on WMI. Ensure that all the necessary firewall ports for WMI are open and that the user account running Royal TS (beware of UAC) or the credentials set in the Remote Desktop connection have local administrative rights on the remote Hyper-V host computer.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PagePerformance_32.svg#img_header) Performance
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PagePerformance_32.svg#img_header) Performance
 
 The **Performance** page allows you to configure various Remote Desktop settings which will directly impact the connection performance.
 
@@ -432,7 +432,7 @@ For connections generated by a Dynamic Folder script, see [EnableGraphicsPipelin
 
 If checked, hardware acceleration will be used where supported. Overview thumbnails may not work with hardware acceleration enabled.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageRedirection_32.svg#img_header) Redirection
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageRedirection_32.svg#img_header) Redirection
 
 The Redirection page allows you to configure device and resource redirection for use in the remote session.
 
@@ -472,7 +472,7 @@ Select the audio redirection mode.
 
 If checked, the default audio input device is redirected from the client to the remote session.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageInput_32.svg#img_header) Input
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageInput_32.svg#img_header) Input
 
 The **Input** page allows you to configure keyboard behavior and keyboard layout in the remote session.
 
@@ -491,7 +491,7 @@ Specify a predefined or custom keyboard layout in your remote session.
 > [!Note]
 > This setting will only be effective for freshly logged on sessions. Changing this setting will not affect sessions where a user is already logged on. Ensure you log off the user before you change this setting.
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageStartProgram_32.svg#img_header) Program
+## ![](/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageStartProgram_32.svg#img_header) Program
 
 The **Program** page allows you to configure the program to be started on the remote server upon connection.
 

@@ -4,7 +4,7 @@ name: Windows Processes
 order: 9860
 ---
 
-# ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PluginIcon_32.svg#img_header) Windows Processes
+# ![](/products/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PluginIcon_32.svg#img_header) Windows Processes
 
 The **Windows Processes** connection can be used to display Windows processes from one or more computers.
 
@@ -12,7 +12,7 @@ The **Windows Processes** connection can be used to display Windows processes fr
 
 The **Windows Processes** are shown in the **Dashboard** panel when you select a Windows Processes connection in the **Navigation** panel.
 
-![WindowsProcesses_Dashboard](/r2023/images/RoyalTS/Plugins/Connections/WindowsProcesses/windowsprocesses_dashboard.png)
+![WindowsProcesses_Dashboard](/products/images/RoyalTS/Plugins/Connections/WindowsProcesses/windowsprocesses_dashboard.png)
 
 ## Dashboard Features
 
@@ -42,7 +42,7 @@ The Windows Processes Properties dialog is shown:
 - for an existing Windows Processes connection by selecting a Windows Processes connection and clicking on the **Properties** command in the **Edit** group on the **Home** ribbon tab.
 - as a bulk-edit dialog when multiple Windows Processes connections were selected in the Folder / Document Dashboard and the **Properties** command in the **Edit** group on the **Home** ribbon tab is clicked. See also:[Bulk Operations](xref:royalts_tutorials_bulk)
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PluginIcon_32.svg#img_header) Windows Processes Properties
+## ![](/products/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PluginIcon_32.svg#img_header) Windows Processes Properties
 
 The **Windows Processes** page allows you to configure basic connection settings.
 
@@ -55,7 +55,7 @@ If checked, Royal TS uses CIM to access the computer.
 
 [!include[description.md](~/royalts/_shared/description.md)]
 
-## ![](/r2023/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PageDisplayOptions_32.svg#img_header) Display Options
+## ![](/products/images/RoyalTS/Plugins/Connections/WindowsProcesses/SVG_PageDisplayOptions_32.svg#img_header) Display Options
 
 The **Display Options** page allows you to configure grid and auto refresh settings.
 

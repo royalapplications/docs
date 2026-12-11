@@ -3,7 +3,7 @@ name: What is Royal TS
 order: 10000
 ---
 
-![](/r2023/images/RoyalTS/Application/SVG_ApplicationIcon_32.svg#img_floatright#img_large)
+![](/products/images/RoyalTS/Application/SVG_ApplicationIcon_32.svg#img_floatright#img_large)
 
 # What is Royal TS
 

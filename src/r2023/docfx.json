@@ -19,7 +19,8 @@
         "files": ["images/**"]
       }
     ],
-    "dest": "../../.output/gh-pages/r2023",
+    "output": "../../.output/gh-pages",
+    "dest": "r2023",
     "globalMetadataFiles": [],
     "fileMetadataFiles": [],
     "template": ["default", "./templates/custom_default/"],

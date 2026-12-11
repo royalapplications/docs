@@ -21,7 +21,7 @@ $doc = New-RoyalDocument -Store $store -FileName "D:\Temp\Test.rtsz" -Name "docu
 # Creates a Royal Server object
 $endpoint = New-RoyalObject -folder $doc -Type RoyalManagementEndpoint -Name "Royal Server Object Test" -Description "description"
 
-# https://docs.royalapps.com/r2021/scripting/objects/gateways/royalmanagementendpoint.html
+# https://docs.royalapps.com/products/scripting/objects/gateways/royalmanagementendpoint.html
 Set-RoyalObjectValue -Object $endpoint -Property "RoyalServerHost" -Value "<HOSTNAME/IP here>"
 Set-RoyalObjectValue -Object $endpoint -Property "RoyalServerCredentialMode" -Value 1
 Set-RoyalObjectValue -Object $endpoint -Property "RoyalServerUsername" -Value "<USERNAME here>"

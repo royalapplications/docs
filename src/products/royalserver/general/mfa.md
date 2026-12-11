@@ -4,7 +4,7 @@ name: Multi Factor Authentication
 order: 9050
 ---
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_MFA_32.svg" class="icon-left icon-lg" alt="" />
+<img src="/products/images/RoyalServer/Svg/SVG_MFA_32.svg" class="icon-left icon-lg" alt="" />
 
 # Multi Factor Authentication
 

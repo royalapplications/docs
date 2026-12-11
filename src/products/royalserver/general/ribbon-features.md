@@ -24,7 +24,7 @@ Via the Ribbon you can manage the basic state of Royal Server:
     - **Contact** opens a new email to us.
     - **Royal Server Web Site** opens our [website](https://www.royalapps.com/server/).
 - Help
-    - **Help** opens a link to [this documentation](https://docs.royalapps.com/r2023/royalserver/introduction/index.html).
+    - **Help** opens a link to [this documentation](xref:royalserver_introduction).
     - **About Royal Server** shows the installed Royal Server version and a link to the License Acknowledgements.
 
 > [!NOTE]

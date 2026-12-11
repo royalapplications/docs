@@ -1,4 +1,4 @@
-## ![](/r2023/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header) Custom Fields
+## ![](/products/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header) Custom Fields
 
 The **Custom Fields** page allows you to enter and store additional information for the object. Custom fields can be used in tasks and templates to inject values from the context connection.
 

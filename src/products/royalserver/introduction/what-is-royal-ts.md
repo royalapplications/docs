@@ -6,7 +6,7 @@ order: 10057
 
 # What is Royal TS?
 
-<img src="/r2023/images/RoyalServer/RoyalTS_ApplicationIcon_256x256.png" style="float: right;width: 50%;height: 50%;max-width:128px">
+<img src="/products/images/RoyalServer/RoyalTS_ApplicationIcon_256x256.png" style="float: right;width: 50%;height: 50%;max-width:128px">
 
 Royal TS is the perfect tool for server administrators, system engineers, developers and IT-focused information workers who need to access remote systems using different protocols (RDP, VNC, SSH, HTTP/S, etc.).
 
