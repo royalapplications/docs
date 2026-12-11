@@ -25,6 +25,10 @@
       <header>
 
         <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="version-reset">
+              A newer version of this website is available.
+              <button class="version-reset-link">Switch to the current version</button>
+          </div>
           <div class="container">
             <div class="navbar-header">
               <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
@@ -92,16 +96,28 @@
 <h5>Note</h5>
 <p>Installed licenses can be found at <code>%ProgramData%\RoyalServer\Licenses\</code>.</p>
 </div>
+<h2 id="new-license-keys">New License Keys</h2>
+<p>Royal Server V5 accepts the new Royal Server license keys in addition to Royal Server V5 license keys. Both can be installed side by side, but only one new license key: installing another new license key replaces the installed one. Royal Server V5 license keys are not affected.</p>
+<p>Royal Server never deletes a replaced license. It moves the license file to <code>%ProgramData%\RoyalServer\Licenses\Superseded\</code>, with the extension <code>.superseded</code>, so the license no longer loads. This also applies to a license key that replaces one with the same registration name, and to a renewed license key installed by the online license check. A license that the Royal Apps license server reports as blocked is moved to <code>%ProgramData%\RoyalServer\Licenses\Blocked\</code>.</p>
+<h2 id="using-a-replaced-license-again">Using a Replaced License Again</h2>
+<p>For example, if you go back to an earlier Royal Server V5 version that does not support the new license keys, or after going back from a newer major version of Royal Server, which keeps only one license:</p>
+<ol>
+<li>Open <code>%ProgramData%\RoyalServer\Licenses\Superseded\</code>.</li>
+<li>Copy the license file to <code>%ProgramData%\RoyalServer\Licenses\</code>.</li>
+<li>Change the extension of the copy from <code>.superseded</code> to <code>.lic</code>. The rest of the file name does not matter.</li>
+<li>Restart the Royal Server service if the Configuration Tool does not show the license.</li>
+</ol>
 
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>

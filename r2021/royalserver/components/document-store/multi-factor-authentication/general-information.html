@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,6 +8,7 @@
       <title>Multi-Factor Authentication </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content="Multi-Factor Authentication ">
+    
     
       <link rel="shortcut icon" href="../../../../favicon.ico">
       <link rel="stylesheet" href="../../../../styles/docfx.vendor.min.css">
@@ -100,15 +101,17 @@ MFA means Multi-Factor Authentication.</p>
 <p>If a user only has one provider configured, and this provider is disabled, the user needs to be enrolled for one of the other currently active providers.</p>
 <p><strong>User Management - Enrolling</strong></p>
 <p>Enrolling a user for a second factor is straight forward. Specify the user, the provider and the needed information. E.g. for TOTP the Issuer and Label are purely for the user interface, for DUO you need to specify the DUO user id. In the case of TOTP, the result is a unique string and a QR code that need to be stored in the Authenticator Apps on the users smartphone (scan the QR code or input the string).</p>
+
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>
@@ -117,12 +120,12 @@ MFA means Multi-Factor Authentication.</p>
               <div class="contribution">
                 <ul class="nav">
                   <li>
-                    <a href="https://github.com/royalapplications/docs/blob/main/src/r2021/royalserver/components/document-store/multi-factor-authentication/general-information.md/#L1" class="contribution-link">Improve this Doc</a>
+                    <a href="https://github.com/royalapplications/docs/blob/main/src/r2021/royalserver/components/document-store/multi-factor-authentication/general-information.md/#L1" class="contribution-link">Edit this page</a>
                   </li>
                 </ul>
               </div>
               <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-                <h5>In This Article</h5>
+                <h5>In this article</h5>
                 <div></div>
               </nav>    
             </div>

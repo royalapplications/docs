@@ -25,6 +25,10 @@
       <header>
 
         <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="version-reset">
+              A newer version of this website is available.
+              <button class="version-reset-link">Switch to the current version</button>
+          </div>
           <div class="container">
             <div class="navbar-header">
               <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
@@ -144,12 +148,13 @@ print(json.dumps({
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>

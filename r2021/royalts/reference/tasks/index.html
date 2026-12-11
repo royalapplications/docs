@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,6 +8,7 @@
       <title> Command Task </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content=" Command Task ">
+    
     
       <link rel="shortcut icon" href="../../../favicon.ico">
       <link rel="stylesheet" href="../../../styles/docfx.vendor.min.css">
@@ -133,7 +134,7 @@ You may also use environment variables (such as %TEMP%).</p>
 <p>Tasks are always executed locally (on the machine where Royal TS is running) but in context of a selection of connections. Using replacement tokens you can inject values from the selected connection(s) (such as custom fields or the URI, even username and password). Executing a task against multiple connections will start one command for each connection.<br>
 To execute tasks on the remote machine, you can make use of tools like psexec (from Microsoft).</p>
 </div>
-<h4 id="about-the-os-x-tab">About the OS X tab</h4>
+<h4 id="about-the-macos-tab">About the macOS tab</h4>
 <p>Since Royal TSX for macOS can also be used to work with your Royal TS documents, you can specify a different command configuration for macOS. Some commands may have a slightly different syntax but basically do the same. To prevent users from creating multiple tasks with the same function for each platform, you can specify a different command configuration for macOS.</p>
 <h2 id="-credentials"><img src="/r2021/images/RoyalTS/Application/SVG_PageCredential_32.svg#img_header" alt=""> Credentials</h2>
 <p>The <strong>Credentials</strong> page allows you to assign a credential to the object. You can specify username and password, assign a predefined credential or you specify a credential by name (ideal when you share your configuration). You can also use the credentials defined in the parent folder.</p>
@@ -204,15 +205,17 @@ To execute tasks on the remote machine, you can make use of tools like psexec (f
 <h5>Important</h5>
 <p>You cannot create connections in the <strong>Application</strong> document. Moving a folder containing connections to a folder in the <strong>Application</strong> document will fail.</p>
 </div>
+
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>
@@ -221,12 +224,12 @@ To execute tasks on the remote machine, you can make use of tools like psexec (f
               <div class="contribution">
                 <ul class="nav">
                   <li>
-                    <a href="https://github.com/royalapplications/docs/blob/main/src/r2021/royalts/reference/tasks/index.md/#L1" class="contribution-link">Improve this Doc</a>
+                    <a href="https://github.com/royalapplications/docs/blob/main/src/r2021/royalts/reference/tasks/index.md/#L1" class="contribution-link">Edit this page</a>
                   </li>
                 </ul>
               </div>
               <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
-                <h5>In This Article</h5>
+                <h5>In this article</h5>
                 <div></div>
               </nav>    
             </div>

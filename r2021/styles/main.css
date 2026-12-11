@@ -458,6 +458,27 @@ article h2#properties {
   /* overflow-y: auto; */
 }
 
+@media screen and (max-width: 991px) {
+  .article.row {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .article-sidebar {
+    order: -1;
+  }
+
+  .article-sidebar .sideaffix {
+    display: block;
+    margin-top: 0;
+    position: static;
+  }
+
+  .article-sidebar .contribution {
+    display: none;
+  }
+}
+
 @media only screen and (max-width: 768px) {
   /* .toc li:last-child:after {
     content: "AAA";

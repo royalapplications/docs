@@ -82,7 +82,7 @@ $doc = New-RoyalDocument -Store $store -FileName &quot;D:\Temp\Test.rtsz&quot; -
 # Creates a Royal Server object
 $endpoint = New-RoyalObject -folder $doc -Type RoyalManagementEndpoint -Name &quot;Royal Server Object Test&quot; -Description &quot;description&quot;
 
-# https://docs.royalapps.com/r2021/scripting/objects/gateways/royalmanagementendpoint.html
+# https://docs.royalapps.com/products/scripting/objects/gateways/royalmanagementendpoint.html
 Set-RoyalObjectValue -Object $endpoint -Property &quot;RoyalServerHost&quot; -Value &quot;&lt;HOSTNAME/IP here&gt;&quot;
 Set-RoyalObjectValue -Object $endpoint -Property &quot;RoyalServerCredentialMode&quot; -Value 1
 Set-RoyalObjectValue -Object $endpoint -Property &quot;RoyalServerUsername&quot; -Value &quot;&lt;USERNAME here&gt;&quot;
@@ -100,12 +100,13 @@ $rsdoc = Open-RoyalServerDocument -RoyalServer $endpoint -RoyalServerDocument $r
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>

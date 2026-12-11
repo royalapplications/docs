@@ -68,7 +68,7 @@
           <div class="col-md-10">
             <article class="content wrap" id="_content" data-uid="royalserver_general_licensing">
 
-<img src="/r2023/images/RoyalServer/Svg/SVG_License_32.svg" class="icon-left icon-lg" alt="">
+<img src="/products/images/RoyalServer/Svg/SVG_License_32.svg" class="icon-left icon-lg" alt="">
 <h1 id="licensing">Licensing</h1>
 <h2 id="show-or-activate-the-licenses-panel">Show or Activate the Licenses Panel</h2>
 <p>In The Royal Server Configuration Tool Navigation Bar, click on the <strong>General</strong> group and then on the <strong>Licenses</strong> entry.</p>
@@ -92,16 +92,38 @@
 <h5>Note</h5>
 <p>Installed licenses can be found at <code>%ProgramData%\RoyalServer\Licenses\</code>.</p>
 </div>
+<h2 id="one-installed-license">One Installed License</h2>
+<p>Royal Server runs with exactly one installed license. Installing a license key replaces the installed license. When you update from an earlier version that had several licenses installed, Royal Server keeps the valid license with the latest end date.</p>
+<p>Royal Server never deletes a replaced license. It moves the license file to <code>%ProgramData%\RoyalServer\Licenses\Superseded\</code>, with the extension <code>.superseded</code>, so the license no longer loads. The same happens when the online license check installs a renewed license key, and when a Royal Server V5 license key is upgraded to a new license key.</p>
+<p>A license that the Royal Apps license server reports as blocked is moved to <code>%ProgramData%\RoyalServer\Licenses\Blocked\</code>.</p>
+<h2 id="going-back-to-an-earlier-version">Going Back to an Earlier Version</h2>
+<p>If you go back to an earlier version of Royal Server, the license this version installed may not be valid there:</p>
+<ul>
+<li>Royal Server V5 versions that support the new license keys accept the installed license.</li>
+<li>Earlier Royal Server V5 versions only accept Royal Server V5 license keys. Your V5 license key is in the <code>Superseded</code> folder.</li>
+</ul>
+<p>To use a license from the <code>Superseded</code> folder again:</p>
+<ol>
+<li>Open <code>%ProgramData%\RoyalServer\Licenses\Superseded\</code>.</li>
+<li>Copy the license file to <code>%ProgramData%\RoyalServer\Licenses\</code>.</li>
+<li>Change the extension of the copy from <code>.superseded</code> to <code>.lic</code>. The rest of the file name does not matter.</li>
+<li>Restart the Royal Server service if the Configuration Tool does not show the license.</li>
+</ol>
+<div class="NOTE">
+<h5>Note</h5>
+<p>Royal Server V5 allows several installed licenses, so the license files of both versions can stay in the <code>Licenses</code> folder. When you update to this version again, Royal Server keeps only one license and moves the other license files to the <code>Superseded</code> folder.</p>
+</div>
 
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>

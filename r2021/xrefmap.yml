@@ -278,13 +278,13 @@ references:
   name: " To-Do Item"
   href: royalts/reference/organization/todo-item.html
 - uid: royalts_reference_rdpgateway
-  name: " Remote Desktop Gateway"
+  name: royalts_reference_rdpgateway
   href: royalts/reference/gateways/rdpgateway.html
 - uid: royalts_reference_royalserver
   name: " Royal Server"
   href: royalts/reference/gateways/royalserver.html
 - uid: royalts_reference_securegateway
-  name: " Secure Gateway"
+  name: royalts_reference_securegateway
   href: royalts/reference/gateways/securegateway.html
 - uid: royalts_reference_tasks
   name: " Command Task"

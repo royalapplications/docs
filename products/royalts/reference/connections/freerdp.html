@@ -72,7 +72,7 @@
 <p>The <strong>Remote Desktop</strong> connection <em>(based on FreeRDP)</em> can be used to connect to remote computers or Hyper-V guests using the remote desktop protocol (RDP). Royal TS V26 runs FreeRDP through the updated Royal TS FreeRDP integration and supports both out-of-process and in-process execution.</p>
 <h2 id="dashboard">Dashboard</h2>
 <p>The <strong>Remote Desktop Dashboard</strong> is shown in the <strong>Dashboard</strong> panel when you select a Remote Desktop connection in the <strong>Navigation</strong> panel. Depending on the Hyper-V configuration of your connection you will either see the <strong>Hyper-V</strong> dashboard pane, the <strong>Sessions</strong> dashboard pane, or both.</p>
-<p><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/remotedesktop_dashboard.png" alt="RemoteDesktop_Dashboard"></p>
+<p><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/remotedesktop_dashboard.png" alt="RemoteDesktop_Dashboard"></p>
 <h2 id="hyper-v-features">Hyper-V Features</h2>
 <ul>
 <li>List of all hosted Hyper-V guests (or instances) and their state.</li>
@@ -142,7 +142,7 @@ This setting is only effective when <strong>Keep tabs open when remotely disconn
 <li>as a bulk-edit dialog when multiple Remote Desktop connections were selected in the <strong>Folder / Document Dashboard</strong> and the <strong>Properties</strong> command in the <strong>Edit</strong> group on the <strong>Home</strong> ribbon tab is clicked.  
 See also: <a class="xref" href="../../tutorials/bulk-operations.html">Bulk Operations</a></li>
 </ul>
-<h2 id="-remote-desktop-properties"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PluginIconConnectionInactive_32.svg#img_header" alt=""> Remote Desktop Properties</h2>
+<h2 id="-remote-desktop-properties"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PluginIconConnectionInactive_32.svg#img_header" alt=""> Remote Desktop Properties</h2>
 <h4 id="display-name-required">Display Name <em>(required)</em></h4>
 <p>Enter a display name for object.</p>
 <h4 id="color">Color</h4>
@@ -165,7 +165,7 @@ See also: <a class="xref" href="../../tutorials/bulk-operations.html">Bulk Opera
 <p>Enter a description for the object.</p>
 <h4 id="mac-address">MAC Address</h4>
 <p>Use this optional field to record the remote computer's MAC address. You can then use this field in templates or tasks, like a wake-on-lan task, for example.</p>
-<h2 id="-display-options"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageDisplayOptions_32.svg#img_header" alt=""> Display Options</h2>
+<h2 id="-display-options"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageDisplayOptions_32.svg#img_header" alt=""> Display Options</h2>
 <h4 id="color-depth">Color Depth</h4>
 <p>The color depth (in bits per pixel) for the control's connection.</p>
 <div class="NOTE">
@@ -194,7 +194,7 @@ Changing the window size will force a reconnect, so that the remote desktop will
 <h5>Note</h5>
 <p>Keep in mind that a large desktop size and high color depth drastically increases memory usage of Royal TS - especially when you connect to many servers at the same time.</p>
 </div>
-<h2 id="-credentials"><img src="/r2023/images/RoyalTS/Application/SVG_PageCredential_32.svg#img_header" alt=""> Credentials</h2>
+<h2 id="-credentials"><img src="/products/images/RoyalTS/Application/SVG_PageCredential_32.svg#img_header" alt=""> Credentials</h2>
 <p>The <strong>Credentials</strong> page allows you to assign a credential to the object. You can specify username and password, assign a predefined credential or you specify a credential by name (ideal when you share your configuration). You can also use the credentials defined in the parent folder.</p>
 <h4 id="do-not-use-any-credentials">Do not use any credentials</h4>
 <p>When selected, no credentials are configured for the object. Connections that require credentials may prompt to enter credentials or fail to connect.</p>
@@ -237,7 +237,7 @@ If you enter '<strong>?</strong>' (without the quotes) as credential name, Royal
 <p>Opens the properties dialog of the source object for the configuration. This button will only be available when the object is configured to use the parent configuration.</p>
 
 <p>See also: <a class="xref" href="../../tutorials/working-with-credentials.html">Working with Credentials</a>, <a class="xref" href="../organization/credential.html">Credential</a>, <a href="https://www.royalapps.com/go/kb-all-teamsharing">About shared documents</a></p>
-<h2 id="-tasks"><img src="/r2023/images/RoyalTS/Application/SVG_PageTasks_32.svg#img_header" alt=""> Tasks</h2>
+<h2 id="-tasks"><img src="/products/images/RoyalTS/Application/SVG_PageTasks_32.svg#img_header" alt=""> Tasks</h2>
 <p>You can specify a task to be executed before a connection is established and after it has been disconnected. For example: establish a VPN connection before you connect and close it after disconnect.</p>
 <h3 id="connect-task">Connect Task</h3>
 <h4 id="do-not-execute-a-task">Do not execute a task</h4>
@@ -292,7 +292,7 @@ If you enter '<strong>?</strong>' (without the quotes) as credential name, Royal
 <p>This setting might be useful if you need to setup a VPN connection. Put all your connections which require you to setup this VPN in one folder and Royal TS will disconnect the VPN connection after the last connection is disconnected.</p>
 </div>
 <p>See also: <a class="xref" href="../../tutorials/working-with-tasks.html">Working with Tasks</a>, <a class="xref" href="../tasks/command.html">Command Task</a></p>
-<h3 id="-key-sequence"><img src="/r2023/images/RoyalTS/Application/SVG_TaskKeySequence_32.svg#img_header" alt=""> Key Sequence</h3>
+<h3 id="-key-sequence"><img src="/products/images/RoyalTS/Application/SVG_TaskKeySequence_32.svg#img_header" alt=""> Key Sequence</h3>
 <p>The <strong>Key Sequence</strong> page allows you to configure a sequence of key strokes (simulating keyboard events) to be sent to the connection after the connection has been established.</p>
 <h4 id="do-not-send-a-key-sequence">Do not send a key sequence</h4>
 <p>This is the default value. If selected, no key sequence is sent to the remote session after connect.</p>
@@ -323,7 +323,7 @@ If you enter '<strong>?</strong>' (without the quotes) as credential name, Royal
 </div>
 <h4 id="edit-source">Edit Source</h4>
 <p>Opens the properties dialog of the source object for the configuration. This button will only be available when the object is configured to use the parent configuration.</p>
-<h2 id="-window-mode"><img src="/r2023/images/RoyalTS/Application/SVG_PageWindowMode_32.svg#img_header" alt=""> Window Mode</h2>
+<h2 id="-window-mode"><img src="/products/images/RoyalTS/Application/SVG_PageWindowMode_32.svg#img_header" alt=""> Window Mode</h2>
 <p>The <strong>Window Mode</strong> page allows you to control where the connection should open. Most connection types support <strong>Main Window (Embedded)</strong> mode and <strong>External Window</strong> mode. Remote Desktop connections, for example, additionally support <strong>External Window (Full Screen)</strong> mode.</p>
 <h4 id="open-connection-in">Open connection in</h4>
 <ul>
@@ -381,7 +381,7 @@ The external connection window will use the sized configured in the connection. 
 <p>When checked, Royal TS will minimize the main window after the connection was established.</p>
 <h4 id="open-display-properties">Open Display Properties</h4>
 <p>Opens the display properties control panel. With the control panel you can identify your screens.</p>
-<h2 id="-dashboard"><img src="/r2023/images/RoyalTS/Application/SVG_PageDashboard_32.svg#img_header" alt=""> Dashboard</h2>
+<h2 id="-dashboard"><img src="/products/images/RoyalTS/Application/SVG_PageDashboard_32.svg#img_header" alt=""> Dashboard</h2>
 <p>The <strong>Dashboard</strong> page allows you to setup the default dashboard behavior for this connection. Dashboards are updated when a selection has changed. By default, the dashboard tab is shown and activated for inactive connections.</p>
 <h4 id="use-the-plugin-default-settings">Use the plugin default settings</h4>
 <p>If selected, Royal TS will use the plugin default settings for the dashboard. You can change the plugin default settings by clicking on the <strong>Settings...</strong> button. Changes to the plugin default settings will affect all connections using the same plugin and the default settings. See also: Plugins</p>
@@ -394,7 +394,7 @@ The external connection window will use the sized configured in the connection. 
 <p>If checked, the Sessions dashboard will automatically retrieve terminal session information from the remote host.</p>
 <h4 id="use-configured-credentials">Use configured credentials</h4>
 <p>If checked, Royal TS will also use the configured credentials to retrieve the dashboard information if necessary.</p>
-<h2 id="-royal-server"><img src="/r2023/images/RoyalTS/Application/SVG_PageManagementEndpoint_32.svg#img_header" alt=""> Royal Server</h2>
+<h2 id="-royal-server"><img src="/products/images/RoyalTS/Application/SVG_PageManagementEndpoint_32.svg#img_header" alt=""> Royal Server</h2>
 <p>The <strong>Royal Server</strong> page allows you to configure a Royal Server object for supported connections or choose to use a Royal Server configuration from the parent folder.</p>
 <h4 id="use-royal-server-from-the-parent-folder">Use Royal Server from the parent folder</h4>
 <p>If checked, Royal TS will look for a configured Royal Server in the parent folder. This option is not available on the document level.</p>
@@ -410,7 +410,7 @@ The external connection window will use the sized configured in the connection. 
 <p>Opens the properties dialog of the source object for the configuration. This button will only be available when the object is configured to use the parent configuration.</p>
 
 <p>See also: <a class="xref" href="../../introduction/introducing-royal-server.html">Introducing Royal Server</a></p>
-<h2 id="-secure-gateway"><img src="/r2023/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header" alt=""> Secure Gateway</h2>
+<h2 id="-secure-gateway"><img src="/products/images/RoyalTS/Application/SVG_PageSecureGateway_32.svg#img_header" alt=""> Secure Gateway</h2>
 <p>The <strong>Secure Gateway</strong> page allows you to configure a Secure Gateway object for supported connections or choose to use a Secure Gateway configuration from the parent folder.</p>
 <p>The following object types can be assigned:</p>
 <ul>
@@ -441,7 +441,7 @@ The Secure Gateway will be used if the target machine cannot be reached directly
 <p>Opens the properties dialog of the source object for the configuration. This button will only be available when the object is configured to use the parent configuration.</p>
 
 <p>See also: <a class="xref" href="../../introduction/introducing-royal-server.html">Introducing Royal Server</a></p>
-<h2 id="-active-plugin"><img src="/r2023/images/RoyalTS/Application/SVG_ApplicationPlugins_32.svg#img_header" alt=""> Active Plugin</h2>
+<h2 id="-active-plugin"><img src="/products/images/RoyalTS/Application/SVG_ApplicationPlugins_32.svg#img_header" alt=""> Active Plugin</h2>
 <p>The <strong>Active Plugin</strong> page allows you to setup which plugin should be used for this connection.</p>
 <h4 id="use-application-default-setting">Use Application Default Setting</h4>
 <p>If checked, the application default plugin is used for this connection. Clear the check box to configure a specific plugin for this connection.</p>
@@ -455,7 +455,7 @@ The Secure Gateway will be used if the target machine cannot be reached directly
 <h4 id="open-plugin-management">Open Plugin Management</h4>
 <p>Click to open the Plugin management dialog.</p>
 <p>See also: <a class="xref" href="../../getting-started/plugins.html">Plugins</a></p>
-<h2 id="-advanced"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageAdvanced_32.svg#img_header" alt=""> Advanced</h2>
+<h2 id="-advanced"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageAdvanced_32.svg#img_header" alt=""> Advanced</h2>
 <h3 id="authentication">Authentication</h3>
 <h4 id="authentication-level">Authentication Level</h4>
 <p>Specifies the authentication level to use for the connection.</p>
@@ -510,7 +510,7 @@ Attempt authentication of the server. If authentication fails, the user will be 
 <p>Specify the number of reconnect attempts during automatic reconnection. Set the value to 0 to disable automatic reconnect.</p>
 <h4 id="load-balance-info">Load Balance Info</h4>
 <p>Specifies the load balancing cookie that will be placed in the X.224 Connection Request packet.</p>
-<h2 id="-remote-desktop-gateway"><img src="/r2023/images/RoyalTS/Application/SVG_PageRDSGateway_32.svg#img_header" alt=""> Remote Desktop Gateway</h2>
+<h2 id="-remote-desktop-gateway"><img src="/products/images/RoyalTS/Application/SVG_PageRDSGateway_32.svg#img_header" alt=""> Remote Desktop Gateway</h2>
 <p>The <strong>Remote Desktop Gateway</strong> page allows you to setup your connection to use a Remote Desktop Gateway.</p>
 <h4 id="gateway-mode">Gateway Mode</h4>
 <ul>
@@ -571,7 +571,7 @@ Each user can define a credential with the same name in his own personal and pro
 This makes sharing files across team members very easy while keeping credentials safe.
 See Work with <a class="xref" href="../../tutorials/working-with-credentials.html#working-with-personal-credentials-and-a-shared-document">Personal Credentials in a Shared Document</a> for more information.</p>
 </div>
-<h2 id="-proxy-settings"><img src="/r2023/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header" alt=""> Proxy Settings</h2>
+<h2 id="-proxy-settings"><img src="/products/images/RoyalTS/Application/SVG_PageProxy_32.svg#img_header" alt=""> Proxy Settings</h2>
 <p>The <strong>Proxy Settings</strong> page allows you to configure a proxy server used for the Remote Desktop connection.</p>
 <h4 id="proxy-mode">Proxy Mode</h4>
 <p>The following proxy modes are available:</p>
@@ -610,7 +610,7 @@ If you enter '<strong>?</strong>' (without the quotes) as credential name, Royal
 <h5>Note</h5>
 <p>Assigning a credential by name is recommended when a team of users share the same configuration file. Each user can define his own credential as long as it is using the same name and saves the credential in his own personal and protected document. This makes sharing files across team members very easy while keeping credentials safe.</p>
 </div>
-<h2 id="-hyper-v"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageHyperV_32.svg#img_header" alt=""> Hyper-V</h2>
+<h2 id="-hyper-v"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageHyperV_32.svg#img_header" alt=""> Hyper-V</h2>
 <p>The <strong>Hyper-V</strong> page allows you to setup your connection as a Hyper-V host to display the Hyper-V management in the Dashboard and optionally allows you to configure a target instance you want to connect to by default.</p>
 <h4 id="hyper-v-mode">Hyper-V Mode</h4>
 <p>Specifies whether or not the remote host is a Hyper-V mode host.</p>
@@ -636,7 +636,7 @@ The Hyper-V dashboard pane is shown in the Dashboard panel for the configured in
 <h5>Note</h5>
 <p>Instance browsing relies on WMI. Ensure that all the necessary firewall ports for WMI are open and that the user account running Royal TS (beware of UAC) or the credentials set in the Remote Desktop connection have local administrative rights on the remote Hyper-V host computer.</p>
 </div>
-<h2 id="-performance"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PagePerformance_32.svg#img_header" alt=""> Performance</h2>
+<h2 id="-performance"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PagePerformance_32.svg#img_header" alt=""> Performance</h2>
 <p>The <strong>Performance</strong> page allows you to configure various Remote Desktop settings which will directly impact the connection performance.</p>
 <h4 id="connection-speed">Connection Speed</h4>
 <p>On Windows 7/Windows Server 2008R2 you need to set the Connection Speed to LAN in order to enable RemoteFX. On Windows 8/Windows Server 2012 this isn't a requirement anymore but you should set it to LAN speed if you are connecting to the server with a high speed connection. The connection speed setting will affect the bandwidth usage in your RDP connections.</p>
@@ -657,7 +657,7 @@ The Hyper-V dashboard pane is shown in the Dashboard panel for the configured in
 <p>For connections generated by a Dynamic Folder script, see <a href="../../../scripting/objects/connections/royalrdsconnection.html#enablegraphicspipeline">EnableGraphicsPipeline</a>.</p>
 <h4 id="hardware-acceleration">Hardware Acceleration</h4>
 <p>If checked, hardware acceleration will be used where supported. Overview thumbnails may not work with hardware acceleration enabled.</p>
-<h2 id="-redirection"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageRedirection_32.svg#img_header" alt=""> Redirection</h2>
+<h2 id="-redirection"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageRedirection_32.svg#img_header" alt=""> Redirection</h2>
 <p>The Redirection page allows you to configure device and resource redirection for use in the remote session.</p>
 <h4 id="printers">Printers</h4>
 <p>If checked, redirection of printers is allowed.</p>
@@ -686,7 +686,7 @@ Audio is disabled on the remote computer.</li>
 </ul>
 <h4 id="record-audio-from-this-computer">Record Audio from this Computer</h4>
 <p>If checked, the default audio input device is redirected from the client to the remote session.</p>
-<h2 id="-input"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageInput_32.svg#img_header" alt=""> Input</h2>
+<h2 id="-input"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageInput_32.svg#img_header" alt=""> Input</h2>
 <p>The <strong>Input</strong> page allows you to configure keyboard behavior and keyboard layout in the remote session.</p>
 <h4 id="accelerator-passthrough">Accelerator Passthrough</h4>
 <p>If checked, keyboard accelerators will be passed to the remote session.</p>
@@ -698,7 +698,7 @@ Audio is disabled on the remote computer.</li>
 <h5>Note</h5>
 <p>This setting will only be effective for freshly logged on sessions. Changing this setting will not affect sessions where a user is already logged on. Ensure you log off the user before you change this setting.</p>
 </div>
-<h2 id="-program"><img src="/r2023/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageStartProgram_32.svg#img_header" alt=""> Program</h2>
+<h2 id="-program"><img src="/products/images/RoyalTS/Plugins/Connections/RemoteDesktopFreeRdp/SVG_PageStartProgram_32.svg#img_header" alt=""> Program</h2>
 <p>The <strong>Program</strong> page allows you to configure the program to be started on the remote server upon connection.</p>
 <h4 id="program">Program</h4>
 <p>Specifies the program to be started on the remote server upon connection. <a class="xref" href="../../advanced/tokens.html">Replacement tokens</a> are supported.</p>
@@ -709,7 +709,7 @@ Audio is disabled on the remote computer.</li>
 <h3 id="remote-app-configuration">Remote App Configuration</h3>
 <h4 id="remote-app-program">Remote App Program</h4>
 <p>Specifies the remote application identifier used by Azure Virtual Desktop. This value is distinct from <strong>Program</strong>, which starts a program after connecting to a full remote desktop. Azure Virtual Desktop <code>.rdpw</code> files normally provide this identifier through the <code>remoteapplicationprogram</code> property.</p>
-<h2 id="-notes"><img src="/r2023/images/RoyalTS/Application/SVG_PageNotes_32.svg#img_header" alt=""> Notes</h2>
+<h2 id="-notes"><img src="/products/images/RoyalTS/Application/SVG_PageNotes_32.svg#img_header" alt=""> Notes</h2>
 <p>The <strong>Notes</strong> page allows you to enter notes for the selected object with HTML formatting, links and embedded images. You can also configure the notes to be inherited from the parent folder.</p>
 <h4 id="use-notes-from-the-parent-folder">Use Notes from the parent folder</h4>
 <p>When selected, Royal TS will display the notes from the parent folder in the notes panel. This option is not available on the document level.</p>
@@ -717,20 +717,20 @@ Audio is disabled on the remote computer.</li>
 <h5>Tip</h5>
 <p>To embed images, drag them into the editor using drag &amp; drop.</p>
 </div>
-<h2 id="-custom-properties"><img src="/r2023/images/RoyalTS/Application/SVG_NotesToolbarListBulleted_32.svg#img_header" alt=""> Custom Properties</h2>
+<h2 id="-custom-properties"><img src="/products/images/RoyalTS/Application/SVG_NotesToolbarListBulleted_32.svg#img_header" alt=""> Custom Properties</h2>
 <p>The <strong>Custom Properties</strong> page allows you to enter and store additional information for the object. Various data formats are available, including protected fields. You can also group properties by using Header.</p>
 <h4 id="inherit-from-parent">Inherit from Parent</h4>
 <p>When checked, the properties configured on the parent folder are shown but are read-only.</p>
 <h4 id="custom-properties">Custom Properties</h4>
 <p>Use the '+' icon to add a header or a Field or multiple fields based on a template. Click on the label to name the field and enter a value. Click the 'Gear' icon to remove a field or header. The 'Gear' icon also shows additional options, like moving a field up or down.</p>
-<h2 id="-custom-fields"><img src="/r2023/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header" alt=""> Custom Fields</h2>
+<h2 id="-custom-fields"><img src="/products/images/RoyalTS/Application/SVG_PageCustomFields_32.svg#img_header" alt=""> Custom Fields</h2>
 <p>The <strong>Custom Fields</strong> page allows you to enter and store additional information for the object. Custom fields can be used in tasks and templates to inject values from the context connection.</p>
 <p>Standard custom fields are also shown in the folder dashboard views and in the properties panel. Protected custom fields can be used to store confidential data (for example when you need an additional password in a task). If you make use of protected custom fields, make sure you encrypt and password protect your document.</p>
 <div class="NOTE">
 <h5>Note</h5>
 <p>Custom fields can be used in Tasks and in the Properties Panel. You can put web page URLs (like an iLO management address) or command lines (such as programs or batch files) in the custom fields and execute them using tasks or directly from the properties panel. Each individual custom field can also be configured to be inherited from the parent folder.</p>
 </div>
-<h2 id="-parent-folder"><img src="/r2023/images/RoyalTS/Application/SVG_FolderClosed_32.svg#img_header" alt=""> Parent Folder</h2>
+<h2 id="-parent-folder"><img src="/products/images/RoyalTS/Application/SVG_FolderClosed_32.svg#img_header" alt=""> Parent Folder</h2>
 <p>The <strong>Parent Folder</strong> page allows you to view or change the parent folder of the selected object. To move multiple objects to another folder use the parent folder page in bulk-edit mode or use the move to command from the <strong>Edit</strong> tab (see <a class="xref" href="../../tutorials/working-with-connections.html">Working with Connections</a>).</p>
 <div class="IMPORTANT">
 <h5>Important</h5>
@@ -740,12 +740,13 @@ Audio is disabled on the remote computer.</li>
 </article>
           </div>
 
-          <div class="hidden-sm col-md-2" role="complementary">
+          <div class="article-sidebar col-md-2" role="complementary">
             <div class="sideaffix">
               <div class="form p-e2">
                 <div class="form-group">
                   <label for="version-select">Version</label>
                   <select id="version-select" class="form-control">
+                    <option value="products">Current Version</option>
                     <option value="r2023">Royal TS V7 / Royal Server V5</option>
                     <option value="r2021">Royal TS V6 / Royal Server V4</option>
                   </select>
