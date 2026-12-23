@@ -64,7 +64,7 @@ Accept wildcard characters: False
 ```
 
 ### -Id
-The id (GUID) of the custom property that should be returned.
+The GUID of the custom property to update. This cmdlet still requires a GUID for -Id. For other IDs, pass the object returned by Get-RoyalObjectCustomProperty to -CustomProperty.
 
 ```yaml
 Type: Guid

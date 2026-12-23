@@ -1,3 +1,3 @@
 ```posh
-$store = New-RoyalStore
+$store = New-RoyalStore -UserName ([Environment]::UserName)
 ```

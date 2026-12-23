@@ -105,6 +105,10 @@ The load balancing cookie that will be placed in the X.224 Connection.
 ### MaxReconnectAttempts
 Type: `int`, Default Value: `3`  
 The number of times to try to reconnect during automatic reconnection. A value between 0 to 200 is allowed.  
+### MinimumTLSVersion
+Type: `int`, Default Value: `0`
+
+Minimum TLS version. Use `0` for TLS 1.0, `1` for TLS 1.1, `2` for TLS 1.2 or `3` for TLS 1.3.
 ### NetworkLevelAuthentication
 Type: `bool`, Default Value: `true`  
 If set to true, network level authentication (credsspsupport) is enabled and required. Applies to Windows Vista or later / Windows Server 2008 or later.  
@@ -117,6 +121,10 @@ Specifies whether the embedded Microsoft RDP ActiveX client shows the Windows cr
 ### PublicMode
 Type: `bool`, Default Value: `false`  
 If set to true, the client control does not cache any data to the local system. Use public mode, for example, when connecting to a business server from a system in a conference center.  
+### RdpEngine
+Type: `int`, Default Value: `0`
+
+Selects the RDP engine for the Microsoft Remote Desktop plugin on Windows. Use `0` for MSTSC (default) or `1` for IronRDP (Preview).
 ### RemoteGuardMode
 Type: `bool`, Default Value: `false`  
 When Remote Guard Mode is enabled, credentials are not sent to the remote PC.  
@@ -133,7 +141,8 @@ The connection's TCP ACK timeout in seconds. Advanced setting for high latency l
 Type: `int`, Default Value: `15`  
 The connection's TCP Connect timeout in seconds. Advanced setting for high latency links. Use if you encounter timeout failures with your connection.  
 ### TLSEncryption
-Type: `bool`, Default Value: `false`  
+Type: `bool`, Default Value: `true`
+
 If set to true transport layer security (TLS) is enabled.  
 ### UseCredentialManager
 Type: `bool`, Default Value: `false`  
@@ -368,6 +377,10 @@ To set this property in a Dynamic Folder script, add it to the RDP connection ob
 
 Use `"False"` to disable the Graphics Pipeline for a connection.
 
+### EnableGraphicsPipelineAVC444
+Type: `bool`, Default Value: `true`
+
+Advertises AVC 444 support when the RDP Graphics Pipeline is enabled.
 ### EnableHardwareMode
 Type: `bool`, Default Value: `false`  
 If checked, hardware acceleration will be used where supported.  
@@ -454,6 +467,10 @@ Type: `int`, Default Value: `0`
 ### Drives
 Type: `string`, Default Value: `Empty String`  
 A string representing the driveletters which should be redirected (e.g. 'CEH' for the drives C:, E: and H:). If empty, all drives are redirected if drive redirection is enabled  
+### RedirectCameras
+Type: `bool`, Default Value: `false`
+
+Redirects local cameras to the remote session when enabled.
 ### RedirectClipboard
 Type: `bool`, Default Value: `true`  
 If set to true, the clipboard is shared and redirected.  

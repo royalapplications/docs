@@ -23,8 +23,8 @@ New-RoyalObject [-Folder] <RoyalFolder> [-Type] <RoyalObjectType> [-Name] <Strin
 
 ### TypeString
 ```
-New-RoyalObject [[-Folder] <RoyalFolder>] [[-TypeString] <String>] [[-Name] <String[]>]
- [[-Description] <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
+New-RoyalObject [[-TypeString] <String>] [-Folder <RoyalFolder>] [-Name <String[]>]
+ [-Description <String>] [-ProgressAction <ActionPreference>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -37,7 +37,14 @@ Use this cmdlet to create folders, connections, tasks or credentials.
 $cred = New-RoyalObject -folder $doc -Type RoyalCredential -Name "My new Credential" -Description "some description"
 ```
 
-The variable $doc is a RoyalDocument created with the New-RoyalDocument cmdlet or returned by the Open-Document cmdlet.
+The variable $doc is a document created by New-RoyalDocument or opened by Open-RoyalDocument.
+
+### EXAMPLE 2
+```
+$proxmox = New-RoyalObject -Folder $doc -TypeString RoyalProxmoxConnection -Name 'Proxmox VE'
+```
+
+Creates a Proxmox VE management connection. Use -TypeString because RoyalProxmoxConnection is not in the -Type list.
 
 ## PARAMETERS
 
@@ -62,22 +69,22 @@ Parameter Sets: TypeString
 Aliases:
 
 Required: False
-Position: 0
+Position: Named
 Default value: None
-Accept pipeline input: True (ByPropertyName, ByValue)
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -Type
 Specifies which type of object should be created.
 
-Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting
+Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting
 
 ```yaml
 Type: RoyalObjectType
 Parameter Sets: Type
 Aliases:
-Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting
+Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting
 
 Required: True
 Position: 1
@@ -87,7 +94,7 @@ Accept wildcard characters: False
 ```
 
 ### -TypeString
-Specifies which type of object should be created by using a string.
+The object class name as a string. Use -TypeString for classes outside the -Type list, such as RoyalProxmoxConnection, RoyalInformation and RoyalAzureBastionGateway. Supply -Folder and -Name with this parameter.
 
 ```yaml
 Type: String
@@ -124,7 +131,7 @@ Parameter Sets: TypeString
 Aliases:
 
 Required: False
-Position: 3
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -135,11 +142,23 @@ The description of the new object.
 
 ```yaml
 Type: String
-Parameter Sets: (All)
+Parameter Sets: Type
 Aliases:
 
 Required: False
 Position: 4
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+```yaml
+Type: String
+Parameter Sets: TypeString
+Aliases:
+
+Required: False
+Position: Named
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False

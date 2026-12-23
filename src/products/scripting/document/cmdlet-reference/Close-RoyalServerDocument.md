@@ -11,7 +11,7 @@ uid: Close-RoyalServerDocument
 # Close-RoyalServerDocument
 
 ## SYNOPSIS
-Close (and unload) a Royal TS/X document from the RoyalStore.
+Closes a Royal Server document in the local store.
 
 ## SYNTAX
 
@@ -21,13 +21,13 @@ Close-RoyalServerDocument [-Document] <RoyalDocument> [-Force] [-ProgressAction 
 ```
 
 ## DESCRIPTION
-This cmdlet will close (and unload) an opened Royal TS/X and removes it from the RoyalStore.
+Closes the local copy of a document opened with Open-RoyalServerDocument. Save any changes with Out-RoyalServerDocument before closing it.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
 ```
-Close-RoyalDocument -Document $doc
+Close-RoyalServerDocument -Document $doc
 ```
 
 When using -Force, the Royal TS/X document is closed even if it has unsaved changes.

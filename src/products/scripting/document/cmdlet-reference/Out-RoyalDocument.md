@@ -21,14 +21,23 @@ Out-RoyalDocument [-Document] <RoyalDocument> [-FileName] <String> [-ProgressAct
 ```
 
 ## DESCRIPTION
-This cmdlet saves a Royal TS/X document (.rtsz file)
+Saves a Royal TS/X document to the specified path. In RoyalDocument.PowerShell V26, -FileName is required even if the document already has a file name. The destination folder must exist.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
 ```
-Out-RoyalDocument -FileName "royaltsdocument.rtsz" -Document $doc
+Out-RoyalDocument -Document $doc -FileName $doc.FileName
 ```
+
+Saves the document to its current path.
+
+### EXAMPLE 2
+```
+Out-RoyalDocument -Document $doc -FileName (Join-Path $HOME 'Copy.rtsz')
+```
+
+Saves the document under a new name and updates its FileName property.
 
 ## PARAMETERS
 
@@ -48,8 +57,7 @@ Accept wildcard characters: False
 ```
 
 ### -FileName
-If specified, this parameter will be used for saving to disk.
-This will also update the $document.FileName property to the new value.
+The required destination path. Use the document's FileName property to save to the same location.
 
 ```yaml
 Type: String

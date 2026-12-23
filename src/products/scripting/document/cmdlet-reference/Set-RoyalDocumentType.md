@@ -30,7 +30,7 @@ This cmdlet sets the document type to Merge (merges all changes from the in-memo
 Set-RoyalDocumentType -Document $document -Type Merge
 ```
 
-This cmdlete only changes the RoyalDocumentType in memory - for persisting call Out-RoyalDocument.
+This changes the document type in memory. To save the change, use Out-RoyalDocument -Document $document -FileName $document.FileName.
 
 ## PARAMETERS
 

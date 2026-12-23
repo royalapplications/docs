@@ -12,6 +12,10 @@ A custom image name from a pre-defined set of images
 ### Name
 Type: `string`, Default Value: `Empty String`  
 The display name of the object.  
+### Port
+Type: `int`, Default Value: `0`
+
+Specifies the WSMan port. A value of `0` uses the default port for the configured transport.
 ### Description
 Type: `string`, Default Value: `Empty String`  
 The description text of the object.  
@@ -46,6 +50,10 @@ If set to true, the view will be refreshed automatically. Requires the AutoRefre
 ### AutoRefreshIntervalInSeconds
 Type: `int`, Default Value: `60`  
 The number of seconds the view will be reloaded. Requires the AutoRefresh property set to true.  
+### ConfigurationName
+Type: `string`, Default Value: `Empty String`
+
+Specifies the PowerShell session configuration. Leave it empty to use the default configuration.
 ### IgnoreCertificateErrors
 Type: `bool`, Default Value: `false`  
 If set to true, certificate errors are ignored.  

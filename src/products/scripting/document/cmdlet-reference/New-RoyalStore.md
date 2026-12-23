@@ -29,10 +29,9 @@ This cmdlet creates a new RoyalStore in memory.
 ```powershell
 $store = New-RoyalStore -UserName "username"
 $doc = New-RoyalDocument -Store $store -FileName doc.rtsz -Name "documentname"
-Write-Host ($row[0] + " - " + $row[1])
 ```
 
-The variable $store is used for New-RoyalDocument cmdlet.
+The new document belongs to the store in $store.
 
 ### EXAMPLE 2
 ```powershell

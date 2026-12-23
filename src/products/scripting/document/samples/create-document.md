@@ -4,19 +4,17 @@ name: Create a Document
 order: 8990
 ---
 
-# Creating a new Document
+# Create a document
 
 [!code-powershell[Main](./_shared/create-doc.ps1)]
 
 > [!NOTE]
-> The parameter "UserName" for the ```New-RoyalStore``` cmdlet is just for logging 
-purposes and not for purposes like authentication. 
+> `New-RoyalStore` uses `-UserName` for logging. It does not sign you in.
 
 [!include[royal-store-reference-note](./_shared/royal-store-referencde-note.md)]
 
 ### Specifying the document type
-By default, the document has the type "Shared (Merge file)" which is a mode that
-supports multiple users working with the document. 
+The default document type is **Shared (Merge file)**. It lets multiple users work on the document.
 
 You can check the current document type with the ```Get-RoyalDocumentType``` cmdlet.
 ```powershell
@@ -31,8 +29,7 @@ Set-RoyalDocumentType -Document $RoyalDocument -Type Overwrite
 ```
 
 ### Saving the document
-So far, this document exists only in memory. In order to store it on disc,
-you need to save it:
+The document is still in memory. In V26, `Out-RoyalDocument` requires `-FileName` even when you supplied a path to `New-RoyalDocument`. Pass `$RoyalDocument.FileName` to save to that path, or specify another path in an existing folder.
 
 [!code-powershell[Main](./_shared/save-doc.ps1)]
 

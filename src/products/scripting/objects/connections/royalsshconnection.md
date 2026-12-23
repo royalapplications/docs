@@ -1,4 +1,4 @@
-﻿---
+---
 uid: scripting_object_royalsshconnection
 name: RoyalSSHConnection
 order: 8900
@@ -1072,6 +1072,26 @@ Specifies the number of stop bits used for the serial port communication. 0 = No
 Type: `int`, Default Value: `15000`  
 The number of milliseconds before a time-out occurs when a write operation does not finish. Default value = 15000. Min. Value = 500.  
 ## SSH Settings
+### OpenSSHAdditionalCiphers
+Type: `string[]`, Default Value: `new string[] { }`
+
+Additional ciphers appended to the OpenSSH defaults.
+### OpenSSHAdditionalHostKeyAlgorithms
+Type: `string[]`, Default Value: `new string[] { }`
+
+Additional host key algorithms appended to the OpenSSH defaults.
+### OpenSSHAdditionalKexAlgorithms
+Type: `string[]`, Default Value: `new string[] { }`
+
+Additional key exchange algorithms appended to the OpenSSH defaults.
+### OpenSSHAdditionalMACs
+Type: `string[]`, Default Value: `new string[] { }`
+
+Additional message authentication algorithms appended to the OpenSSH defaults.
+### OpenSSHAdditionalPubkeyAcceptedAlgorithms
+Type: `string[]`, Default Value: `new string[] { }`
+
+Additional accepted public key algorithms appended to the OpenSSH defaults.
 ### PreferKnownHostKeys
 Type: `bool`, Default Value: `true`  
 Prefer known host keys when negotiating host key algorithms.  

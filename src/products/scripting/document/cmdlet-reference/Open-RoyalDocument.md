@@ -28,20 +28,18 @@ This cmdlet opens an existing Royal TS/X document from the filesystem.
 
 ### EXAMPLE 1
 ```
-$doc = Open-RoyalDocument -Store $store -FileName "f:\documents\document.rtsz" -Password (Read-Host -AsSecureString "Password")
+$doc = Open-RoyalDocument -Store $store -FileName $fileName -Interactive
 ```
 
-This command opens an existing Royal TS/X document specified in -FileName.
-If the -Interactive switch is specified, the cmdlet is asking for the password.
+Opens an existing document at $fileName and prompts for a password if needed.
 
 ### EXAMPLE 2
 ```
-$pwd = ConvertTo-SecureString "super-secure-pwd" -AsPlainText -Force
-$doc = Open-RoyalDocument -Store $store -FileName "f:\documents\document.rtsz" -Password $pwd
+$documentPassword = Read-Host -Prompt "Document password" -AsSecureString
+$doc = Open-RoyalDocument -Store $store -FileName $fileName -Password $documentPassword
 ```
 
-In this example, the password is passed on to the cmdlet.
-Note: we do not recommend to put passwords of your Royal TS/X documents in your scripts!
+Pass a SecureString to -Password when opening a password-protected document without -Interactive.
 
 ## PARAMETERS
 

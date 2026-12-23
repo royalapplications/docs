@@ -86,8 +86,9 @@ The label for the generated TOTP code.
 Type: `int`, Default Value: `30`  
 Valid period in seconds.  
 ### MfaTotpSecret
-Type: `string`, Default Value: `Empty String`  
-The secret to generate the TOTP code.  
+Type: `string`, Default Value: `Empty String`
+
+The secret used to generate time-based one-time passwords. In V26, use `MfaTotpSecret` in place of `MfaTotpGeneratorSecret`. Existing values migrate when the document opens.
 ## Private Key
 ### PrivateKeyMode
 Type: `int`, Default Value: `0`  

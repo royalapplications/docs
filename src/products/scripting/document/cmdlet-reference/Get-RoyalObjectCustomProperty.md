@@ -57,7 +57,7 @@ Accept wildcard characters: False
 ```
 
 ### -Id
-The id (GUID) of the custom property that should be returned.
+The custom property ID as a string. IDs can contain values other than GUIDs. Omit -Id to return all custom properties.
 
 ```yaml
 Type: String
@@ -66,7 +66,7 @@ Aliases:
 
 Required: False
 Position: 1
-Default value: 00000000-0000-0000-0000-000000000000
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```

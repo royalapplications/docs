@@ -4,11 +4,11 @@ name: Create a Connection
 order: 8980
 ---
 
-# Create a new Connection
+# Create a new connection
 
 [!code-powershell[Main](./_shared/create-doc.ps1)]
 
-Create a new connection
+### Remote Desktop
 
 ```powershell
 # Create a new folder for storing our demo server connection object
@@ -26,6 +26,16 @@ $RDS.CreatedBy = $creator
 $RDS.ModifiedBy = $creator
 ```
 
-If you want to save this to the filesystem:
+### Proxmox VE
+
+Use `-TypeString` to create a [Proxmox VE management connection](../../objects/connections/royalproxmoxconnection.md). This class is not in the `-Type` list.
+
+```powershell
+$proxmox = New-RoyalObject -Folder $Folder -TypeString RoyalProxmoxConnection -Name 'Proxmox VE'
+```
+
+### Save the document
+
+Save the document to its current path and close it.
 
 [!code-powershell[Main](./_shared/save-doc.ps1)]

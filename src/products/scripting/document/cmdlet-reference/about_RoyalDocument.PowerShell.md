@@ -9,9 +9,6 @@ Describes how to use PowerShell to create and modify Royal TS/X documents (.rtsz
 
 The PowerShell module can be used on Windows, macOS and Linux (using PowerShell Core). There is no need to install Royal TS/X or to apply a license in order to use the PowerShell module. Simply install the module and import it in your scripts.
 
-<!-- ## Optional Subtopics
-{{ Optional Subtopic Placeholder }} -->
-
 # EXAMPLES
 
 ## SETUP
@@ -22,66 +19,45 @@ Install the latest module on your system using this command:
 ```powershell
 Install-Module -Name RoyalDocument.PowerShell
 ```
-In order to work with the RoyalDocument PowerShell commandlets, you need to register them (import them) into your PowerShell session. Just issue the following command and you are good to go:
+Import the module into your PowerShell session.
 ```powershell
 Import-Module RoyalDocument.PowerShell
 ```
 
 ## FIRST STEPS
-Most of the RoyalDocument related objects are known from the Royal TS UI - e.g. RoyalDocument (a document), RoyalCredential (a credential), RoyalFolder (a folder) etc. With the exception of the RoyalStore which is the base class that holds all references to open RoyalDocuments.
-
-For a complete list of all available objects and properties can be found in the scripting reference.
-
-A simple script that just opens a RoyalStore, adds a RoyalDocument, saves it and closes it looks like this:
+A RoyalStore keeps track of open Royal TS/X documents. Create a store, then create a document in memory and give it a path in your home directory.
 
 ```powershell
-# create a new RoyalStore in memory
-$store = New-RoyalStore -UserName "michaelseirer"
-
-# create a new RoyalDocument with the new .rtsz format
-$newDocumentPath = "C:\Users\michaelseirer\Documents\new.rtsz"
-$newDocument = New-RoyalDocument -Name "Powershell TestDocument" -FileName $newDocumentPath -Store $store 
-
-# save it to disk
-Out-RoyalDocument -Document $newDocument
+$store = New-RoyalStore -UserName ([Environment]::UserName)
+$newDocumentPath = Join-Path $HOME 'RoyalDocument-example.rtsz'
+$newDocument = New-RoyalDocument -Store $store -Name 'Example' -FileName $newDocumentPath
 ```
 
 ## WORKING WITH OBJECTS
-Adding different objects to an open RoyalDocument is easy:
+Add a folder and a Windows Events connection to the document.
 
 ```powershell
-$doc = New-RoyalObject -folder $newDocument -Type RoyalFolder -Name "DMZ-NET"
-
-$events = New-RoyalObject -folder $newDocument -Type RoyalWindowsEventsConnection -Name "Windows Events"
-
-Set-RoyalObjectValue -Object $events -Property "URI" -Value "192.168.1.145"
+$folder = New-RoyalObject -Folder $newDocument -Type RoyalFolder -Name 'DMZ'
+$events = New-RoyalObject -Folder $folder -Type RoyalWindowsEventsConnection -Name 'Windows Events'
+$events.URI = 'events.example.com'
 ```
 
-To get a list of all available types, browse the -Type parameter with pressing TAB multiple times.
+Use tab completion with -Type for the built-in list. For other classes, such as RoyalProxmoxConnection, pass the class name to -TypeString.
 
-# NOTE
-In a PowerShell session, you can get information to all commandlets by using the Get-Help command.
+## SAVING A DOCUMENT
+Out-RoyalDocument requires -FileName in V26, even when the document already has a path. Choose an existing folder. Close the document after saving it.
 
+```powershell
+Out-RoyalDocument -Document $newDocument -FileName $newDocument.FileName
+Close-RoyalDocument -Document $newDocument
+```
 
-<!-- 
+## UPGRADING TO V26
+Set-RoyalDocumentPassword uses -NewPassword for unattended changes. Use -Interactive to enter passwords and confirm the change at the prompt.
 
-# NOTE
-{{ Note Placeholder - Additional information that a user needs to know.}}
+Get-RoyalObjectCustomProperty returns IDs as strings. Use the original ID when reading, removing or reordering a property. Set-RoyalObjectCustomProperty -Id still expects a GUID. For other IDs, pass the property object to -CustomProperty.
 
-# TROUBLESHOOTING NOTE
-{{ Troubleshooting Placeholder - Warns users of bugs}}
-
-{{ Explains behavior that is likely to change with fixes }}
+Use RoyalCredential.MfaTotpSecret in place of the deprecated RoyalCredential.MfaTotpGeneratorSecret. Existing values migrate when you open the document.
 
 # SEE ALSO
-{{ See also placeholder }}
-
-{{ You can also list related articles, blogs, and video URLs. }}
-
-# KEYWORDS
-{{List alternate names or titles for this topic that readers might use.}}
-
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }} -->
+Use Get-Help New-RoyalObject -Examples for more examples and Get-RoyalPropertyHelp to find connection settings.

@@ -6,11 +6,12 @@ order: 8970
 
 # Working with Credentials
 
-There is a couple of ways you can specify a credential for a connection or a folder. 
+You can specify credentials for a connection or folder in several ways.
+
 1. Do not use any credentials - no credentials are defined and the 
 connection might ask for credentials (See example 1)
 2. Use credentials from parent folder - this delegates the lookup for a 
-credential to a parent folder int the current Royal Document
+credential to a parent folder in the current document
 3. Specify username and password - stores the information directly on the connection
 object (see example 3)
 4. Use an existing credential - this references another credential via ID. This
@@ -19,7 +20,13 @@ ID is searched in all open documents in the current Royal Store.  (see example 4
 name is searched in all open documents in the current Royal Store. (see example 5)
 
 
-Create a new connection
+Start with an open document in `$RoyalDocument`. Create a connection, then choose one of the five alternatives below.
+
+```powershell
+$exampleRDPConnection = New-RoyalObject -Folder $RoyalDocument -Type RoyalRDSConnection -Name 'Example'
+```
+
+In V26, scripts that use a [credential object](../../objects/organization/royalcredential.md) for time-based one-time passwords should use `RoyalCredential.MfaTotpSecret`. The module migrates the deprecated `MfaTotpGeneratorSecret` value when opening the document.
 
 ```powershell
 ################################################################################
@@ -33,11 +40,13 @@ $exampleRDPConnection.CredentialMode = 0
 $exampleRDPConnection.CredentialFromParent = $true
 
 ################################################################################
-# example 3: Specify username and password directly on the object itself 
+# Example 3. Specify credentials on the connection
 ################################################################################
+$credential = Get-Credential
+$exampleRDPConnection.CredentialFromParent = $false
 $exampleRDPConnection.CredentialMode = 2
-$exampleRDPConnection.CredentialUsername = "username"
-$exampleRDPConnection.CredentialPassword = "secure-pwd"
+$exampleRDPConnection.CredentialUsername = $credential.UserName
+$exampleRDPConnection.CredentialPassword = $credential.GetNetworkCredential().Password
 $exampleRDPConnection.CredentialAutologon = $true
 
 ################################################################################
@@ -46,7 +55,7 @@ $exampleRDPConnection.CredentialAutologon = $true
 ################################################################################
 $exampleRDPConnection.CredentialMode = 3
 $exampleRDPConnection.CredentialId = "12345678-d89a-434e-b42d-ae3985f2ceb1"
-# Royal TSX will omit the domain portion of the username
+# Keep the domain portion of the username
 $exampleRDPConnection.CredentialOmitDomain = $false 
 # Royal TSX will use it to logon automatically
 $exampleRDPConnection.CredentialAutologon = $true 
@@ -58,7 +67,7 @@ $exampleRDPConnection.CredentialAutologon = $true
 $exampleRDPConnection.CredentialMode = 4
 #any Name from a credential object
 $exampleRDPConnection.CredentialName = "credential-name" 
-# Royal TSX will omit the domain portion of the username
+# Keep the domain portion of the username
 $exampleRDPConnection.CredentialOmitDomain = $false
 # Royal TSX will use it to logon automatically 
 $exampleRDPConnection.CredentialAutologon = $true 

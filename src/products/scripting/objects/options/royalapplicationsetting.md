@@ -250,6 +250,10 @@ Type: `int`, Default Value: `0`
  1 = Always apply override, except when Alt key is pressed   
  2 = Apply override when Ctrl key is pressed   
  3 = Always apply override, except when Ctrl key is pressed  
+### RemoveExternalConnectionTabs
+Type: `bool`, Default Value: `false`
+
+Hides connection tabs while the sessions run in external windows or full screen.
 ### TabSwitcherMode
 Type: `int`, Default Value: `0`  
 0 = Activation Sequence   
@@ -521,6 +525,14 @@ A warning is shown when enabling show only connected
 ### DontShowShowOnlyFavoritesWarning
 Type: `bool`, Default Value: `false`  
 A warning is shown when enabling show only favorites  
+### DontShowSubscriptionFreeEditionNotification
+Type: `bool`, Default Value: `false`
+
+Hides the Free Edition notification after a subscription expires.
+### DontShowSubscriptionGracePeriodNotification
+Type: `bool`, Default Value: `false`
+
+Hides the subscription grace period notification.
 ### DontShowTaskAssignmentHint
 Type: `bool`, Default Value: `false`  
 Hint in the task assignment (info bar)  
@@ -811,6 +823,10 @@ Show Tooltips in Dialogs
 ### ShowTooltipsInTree
 Type: `bool`, Default Value: `true`  
 Show Tooltips in the Navigation tree  
+### SortDocumentsAlphabetically
+Type: `bool`, Default Value: `false`
+
+Sorts open documents alphabetically in the Navigation tree.
 ### TabCustomCaption
 Type: `string`, Default Value: `$Name$`  
 Display a custom tab caption using replacement tokens  

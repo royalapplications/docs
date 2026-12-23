@@ -64,7 +64,7 @@ Accept wildcard characters: False
 ```
 
 ### -Id
-The id (GUID) of the custom property that should be returned.
+The string ID of the custom property to remove. Use the Id returned by Get-RoyalObjectCustomProperty.
 
 ```yaml
 Type: String
@@ -73,13 +73,13 @@ Aliases:
 
 Required: True
 Position: 1
-Default value: 00000000-0000-0000-0000-000000000000
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -CustomProperty
-The custom property object used to set the label and value.
+The custom property to remove, as returned by Get-RoyalObjectCustomProperty.
 
 ```yaml
 Type: CustomProperty
@@ -114,7 +114,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### RoyalDocument.PowerShell.RoyalObjectCmdLets.CustomProperty
-The custom property object used to set the label and value.
+The custom property to remove, as returned by Get-RoyalObjectCustomProperty.
 
 ## OUTPUTS
 

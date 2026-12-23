@@ -1,2 +1,2 @@
 > [!NOTE]
-> The cmdlet ```Close-Document``` is removing the document from the Store.
+> `Close-RoyalDocument` removes the document from the store. Save changes before closing it.

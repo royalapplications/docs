@@ -1,4 +1,2 @@
 > [!NOTE]
-> The RoyalStore acts a container for open documents. Features that reference
-other documents (e.g. Credentials referenced by Name or ID) are looking for
-all open documents in the store.
+> A RoyalStore holds references to open documents. When you reference a credential by name or ID, the store searches the documents it has open.

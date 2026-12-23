@@ -1,13 +1,5 @@
-################################################################################
-# Open a new Royal Document from the file system
-################################################################################
-import-module royaldocument.powershell
+Import-Module RoyalDocument.PowerShell
 
-# All work with Royal Documents are handled by a store which hold references to
-# open documents
-$RoyalStore = New-RoyalStore -UserName ($env:USERDOMAIN + '\' + $env:USERNAME)
-
-# open the Royal Document
-$RoyalDocumentPath = Join-Path -Path $env:USERPROFILE -ChildPath ('Documents\' + $env:USERDOMAIN + '.rtsz')
-
-$RoyalDocument = Open-RoyalDocument -Name $env:USERDOMAIN -FileName $RoyalDocumentPath -Store $RoyalStore
+$RoyalStore = New-RoyalStore -UserName ([Environment]::UserName)
+$RoyalDocumentPath = Join-Path $HOME 'RoyalDocument-example.rtsz'
+$RoyalDocument = Open-RoyalDocument -Store $RoyalStore -FileName $RoyalDocumentPath

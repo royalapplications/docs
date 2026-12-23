@@ -17,24 +17,29 @@ Sets the password of a Royal TS/X document.
 
 ```
 Set-RoyalDocumentPassword [-Document] <RoyalDocument> [[-NewPassword] <SecureString>]
- [[-OldPassword] <SecureString>] [-Interactive] [-NewLockdownPassword <SecureString>]
- [-OldLockdownPassword <SecureString>] [-LockdownPolicy <LockdownPolicy>] [-ProgressAction <ActionPreference>]
+ [[-OldPassword] <SecureString>] [-Interactive] [[-NewLockdownPassword] <SecureString>]
+ [[-OldLockdownPassword] <SecureString>] [[-LockdownPolicy] <LockdownPolicy>] [-ProgressAction <ActionPreference>]
  [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-This cmdlet allows you to set or change the password of a Royal TS/X document.
+Sets or changes the document password in memory. Back up the document before changing passwords. Save the changes with Out-RoyalDocument and specify -FileName.
 
 ## EXAMPLES
 
 ### EXAMPLE 1
 ```
-Set-RoyalDocumentPassword -Document $document -OldPassword $oldPwd -Password $newPwd -Interactive
+Set-RoyalDocumentPassword -Document $document -OldPassword $oldPassword -NewPassword $newPassword
 ```
 
-$oldPwd and $newPwd are SecureStrings.
-Use (Read-Host -AsSecureString "Password") or ConvertTo-SecureString.
-If the -Interactive switch is specified, the cmdlet is asking for the password.
+Supply the current and new passwords as SecureString values. Omit -OldPassword if the document has no password. Without -Interactive, the cmdlet skips the extra confirmation prompt. This example assumes the document has no lockdown password.
+
+### EXAMPLE 2
+```
+Set-RoyalDocumentPassword -Document $document -Interactive
+```
+
+Prompts for the passwords, lockdown settings and confirmation. Use this form in an interactive session.
 
 ## PARAMETERS
 
@@ -54,7 +59,7 @@ Accept wildcard characters: False
 ```
 
 ### -NewPassword
-The new password for the document.
+The new password as a SecureString. Required unless you specify -Interactive.
 
 ```yaml
 Type: SecureString
@@ -69,7 +74,7 @@ Accept wildcard characters: False
 ```
 
 ### -OldPassword
-The old password of the document.
+The current password as a SecureString. Required for a password-protected document unless you specify -Interactive.
 
 ```yaml
 Type: SecureString
@@ -84,7 +89,7 @@ Accept wildcard characters: False
 ```
 
 ### -Interactive
-If specified, the password will be prompted (the password parameters are ignored).
+Prompts for passwords and lockdown settings, then asks for confirmation. In this mode, the cmdlet ignores the supplied password and policy parameters.
 
 ```yaml
 Type: SwitchParameter
@@ -138,7 +143,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 6
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -153,7 +158,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 4
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -168,7 +173,7 @@ Parameter Sets: (All)
 Aliases:
 
 Required: False
-Position: Named
+Position: 5
 Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
@@ -198,9 +203,12 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 The Royal TS/X document to change the password.
 
 ### System.Management.Automation.SwitchParameter
-If specified, the password will be prompted (the password parameters are ignored).
+Prompts for passwords and lockdown settings, then asks for confirmation. In this mode, the cmdlet ignores the supplied password and policy parameters.
 
 ## OUTPUTS
+
+### RoyalDocumentLibrary.RoyalDocument
+The document with the updated passwords.
 
 ## NOTES
 

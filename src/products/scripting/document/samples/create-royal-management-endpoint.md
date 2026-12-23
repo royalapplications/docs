@@ -16,7 +16,7 @@ Import-Module RoyalDocument.PowerShell
 $store = New-RoyalStore -UserName "ScriptUser"
 
 # Creates a new document
-$doc = New-RoyalDocument -Store $store -FileName "D:\Temp\Test.rtsz" -Name "documentname"
+$doc = New-RoyalDocument -Store $store -FileName (Join-Path $HOME 'RoyalServer-example.rtsz') -Name "documentname"
 
 # Creates a Royal Server object
 $endpoint = New-RoyalObject -folder $doc -Type RoyalManagementEndpoint -Name "Royal Server Object Test" -Description "description"
@@ -28,7 +28,7 @@ Set-RoyalObjectValue -Object $endpoint -Property "RoyalServerUsername" -Value "<
 Set-RoyalObjectValue -Object $endpoint -Property "RoyalServerPassword" -Value "<PASSWORD here>"
 
 # Save the document?
-# Out-RoyalDocument -Document $doc
+# Out-RoyalDocument -Document $doc -FileName $doc.FileName
 
 # This gets a list of all available Royal Server documents
 $rsdocs = Get-RoyalServerDocument -RoyalServer $endpoint -IgnoreCertificateWarning

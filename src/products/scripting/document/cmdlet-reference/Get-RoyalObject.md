@@ -37,7 +37,14 @@ This cmdlet returns one or more objects from a document or folder.
 Get-RoyalObject -Folder $doc -Type RoyalFolder -Name "Fold*" | Select-Object Name
 ```
 
-This cmdlet returns all Folders from $doc that start with "Fold" in its Name property.
+Returns the folders in $doc whose names start with "Fold".
+
+### EXAMPLE 2
+```
+Get-RoyalObject -Folder $doc -Name 'Proxmox*' | Where-Object { $_.ObjectType -eq 'RoyalProxmoxConnection' }
+```
+
+Finds Proxmox VE connections whose names start with "Proxmox". The -Type parameter does not list this class, so the script checks ObjectType after the name search.
 
 ## PARAMETERS
 
@@ -58,19 +65,19 @@ Accept wildcard characters: False
 ```
 
 ### -Type
-The type of objects that should be returned.
+Limits the results to the specified type. Use -Name with a specific name or prefix to search across object types.
 
-Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting
+Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting
 
 ```yaml
 Type: RoyalObjectType
 Parameter Sets: TypeOrName
 Aliases:
-Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting
+Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting
 
 Required: False
 Position: 1
-Default value: RoyalFolder
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
@@ -122,7 +129,7 @@ Accept wildcard characters: False
 ```
 
 ### -Id
-The id (Guid) fo the object to return.
+The ID of the object to return, expressed as a GUID string.
 
 ```yaml
 Type: String

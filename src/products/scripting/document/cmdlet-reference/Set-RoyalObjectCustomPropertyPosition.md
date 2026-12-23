@@ -41,7 +41,7 @@ This cmdlet sets the custom property position to the 3rd entry for the given $ob
 
 ### EXAMPLE 2
 ```
-Set-RoyalObjectCustomProperty -CustomProperty $customProperty -Position 3
+Set-RoyalObjectCustomPropertyPosition -CustomProperty $customProperty -Position 3
 ```
 
 This cmdlet sets the custom property position to the 3rd entry for the given $object.
@@ -64,7 +64,7 @@ Accept wildcard characters: False
 ```
 
 ### -Id
-The id (GUID) of the custom property that should be returned.
+The string ID of the custom property to move. Use the Id returned by Get-RoyalObjectCustomProperty.
 
 ```yaml
 Type: String
@@ -73,13 +73,13 @@ Aliases:
 
 Required: True
 Position: 1
-Default value: 00000000-0000-0000-0000-000000000000
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
 ### -CustomProperty
-The custom property object used to set the label and value.
+The custom property to move, as returned by Get-RoyalObjectCustomProperty.
 
 ```yaml
 Type: CustomProperty
@@ -94,7 +94,7 @@ Accept wildcard characters: False
 ```
 
 ### -Position
-The position of the custom property.
+The new position of the custom property. Positions start at 1.
 
 ```yaml
 Type: Int32
