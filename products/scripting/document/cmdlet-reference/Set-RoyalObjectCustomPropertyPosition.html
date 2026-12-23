@@ -88,7 +88,7 @@
 </code></pre>
 <p>This cmdlet sets the custom property position to the 3rd entry for the given $object.</p>
 <h3 id="example-2">EXAMPLE 2</h3>
-<pre><code>Set-RoyalObjectCustomProperty -CustomProperty $customProperty -Position 3
+<pre><code>Set-RoyalObjectCustomPropertyPosition -CustomProperty $customProperty -Position 3
 </code></pre>
 <p>This cmdlet sets the custom property position to the 3rd entry for the given $object.</p>
 <h2 id="parameters">PARAMETERS</h2>
@@ -105,19 +105,19 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-id">-Id</h3>
-<p>The id (GUID) of the custom property that should be returned.</p>
+<p>The string ID of the custom property to move. Use the Id returned by Get-RoyalObjectCustomProperty.</p>
 <pre><code class="lang-yaml">Type: String
 Parameter Sets: ObjectAndId
 Aliases:
 
 Required: True
 Position: 1
-Default value: 00000000-0000-0000-0000-000000000000
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-customproperty">-CustomProperty</h3>
-<p>The custom property object used to set the label and value.</p>
+<p>The custom property to move, as returned by Get-RoyalObjectCustomProperty.</p>
 <pre><code class="lang-yaml">Type: CustomProperty
 Parameter Sets: CustomProperty
 Aliases:
@@ -129,7 +129,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-position">-Position</h3>
-<p>The position of the custom property.</p>
+<p>The new position of the custom property. Positions start at 1.</p>
 <pre><code class="lang-yaml">Type: Int32
 Parameter Sets: ObjectAndId
 Aliases:

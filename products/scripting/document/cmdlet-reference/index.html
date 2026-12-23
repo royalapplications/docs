@@ -74,8 +74,6 @@
 <p>Describes how to use PowerShell to create and modify Royal TS/X documents (.rtsz files).</p>
 <h1 id="long-description">LONG DESCRIPTION</h1>
 <p>The PowerShell module can be used on Windows, macOS and Linux (using PowerShell Core). There is no need to install Royal TS/X or to apply a license in order to use the PowerShell module. Simply install the module and import it in your scripts.</p>
-<!-- ## Optional Subtopics
-{{ Optional Subtopic Placeholder }} -->
 <h1 id="examples">EXAMPLES</h1>
 <h2 id="setup">SETUP</h2>
 <p>The PowerShell module is available for free on the PowerShell Gallery:
@@ -83,56 +81,33 @@
 <p>Install the latest module on your system using this command:</p>
 <pre><code class="lang-powershell">Install-Module -Name RoyalDocument.PowerShell
 </code></pre>
-<p>In order to work with the RoyalDocument PowerShell commandlets, you need to register them (import them) into your PowerShell session. Just issue the following command and you are good to go:</p>
+<p>Import the module into your PowerShell session.</p>
 <pre><code class="lang-powershell">Import-Module RoyalDocument.PowerShell
 </code></pre>
 <h2 id="first-steps">FIRST STEPS</h2>
-<p>Most of the RoyalDocument related objects are known from the Royal TS UI - e.g. RoyalDocument (a document), RoyalCredential (a credential), RoyalFolder (a folder) etc. With the exception of the RoyalStore which is the base class that holds all references to open RoyalDocuments.</p>
-<p>For a complete list of all available objects and properties can be found in the scripting reference.</p>
-<p>A simple script that just opens a RoyalStore, adds a RoyalDocument, saves it and closes it looks like this:</p>
-<pre><code class="lang-powershell"># create a new RoyalStore in memory
-$store = New-RoyalStore -UserName &quot;michaelseirer&quot;
-
-# create a new RoyalDocument with the new .rtsz format
-$newDocumentPath = &quot;C:\Users\michaelseirer\Documents\new.rtsz&quot;
-$newDocument = New-RoyalDocument -Name &quot;Powershell TestDocument&quot; -FileName $newDocumentPath -Store $store 
-
-# save it to disk
-Out-RoyalDocument -Document $newDocument
+<p>A RoyalStore keeps track of open Royal TS/X documents. Create a store, then create a document in memory and give it a path in your home directory.</p>
+<pre><code class="lang-powershell">$store = New-RoyalStore -UserName ([Environment]::UserName)
+$newDocumentPath = Join-Path $HOME 'RoyalDocument-example.rtsz'
+$newDocument = New-RoyalDocument -Store $store -Name 'Example' -FileName $newDocumentPath
 </code></pre>
 <h2 id="working-with-objects">WORKING WITH OBJECTS</h2>
-<p>Adding different objects to an open RoyalDocument is easy:</p>
-<pre><code class="lang-powershell">$doc = New-RoyalObject -folder $newDocument -Type RoyalFolder -Name &quot;DMZ-NET&quot;
-
-$events = New-RoyalObject -folder $newDocument -Type RoyalWindowsEventsConnection -Name &quot;Windows Events&quot;
-
-Set-RoyalObjectValue -Object $events -Property &quot;URI&quot; -Value &quot;192.168.1.145&quot;
+<p>Add a folder and a Windows Events connection to the document.</p>
+<pre><code class="lang-powershell">$folder = New-RoyalObject -Folder $newDocument -Type RoyalFolder -Name 'DMZ'
+$events = New-RoyalObject -Folder $folder -Type RoyalWindowsEventsConnection -Name 'Windows Events'
+$events.URI = 'events.example.com'
 </code></pre>
-<p>To get a list of all available types, browse the -Type parameter with pressing TAB multiple times.</p>
-<h1 id="note">NOTE</h1>
-<p>In a PowerShell session, you can get information to all commandlets by using the Get-Help command.</p>
-<!-- 
-
-# NOTE
-{{ Note Placeholder - Additional information that a user needs to know.}}
-
-# TROUBLESHOOTING NOTE
-{{ Troubleshooting Placeholder - Warns users of bugs}}
-
-{{ Explains behavior that is likely to change with fixes }}
-
-# SEE ALSO
-{{ See also placeholder }}
-
-{{ You can also list related articles, blogs, and video URLs. }}
-
-# KEYWORDS
-{{List alternate names or titles for this topic that readers might use.}}
-
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }}
-- {{ Keyword Placeholder }} -->
+<p>Use tab completion with -Type for the built-in list. For other classes, such as RoyalProxmoxConnection, pass the class name to -TypeString.</p>
+<h2 id="saving-a-document">SAVING A DOCUMENT</h2>
+<p>Out-RoyalDocument requires -FileName in V26, even when the document already has a path. Choose an existing folder. Close the document after saving it.</p>
+<pre><code class="lang-powershell">Out-RoyalDocument -Document $newDocument -FileName $newDocument.FileName
+Close-RoyalDocument -Document $newDocument
+</code></pre>
+<h2 id="upgrading-to-v26">UPGRADING TO V26</h2>
+<p>Set-RoyalDocumentPassword uses -NewPassword for unattended changes. Use -Interactive to enter passwords and confirm the change at the prompt.</p>
+<p>Get-RoyalObjectCustomProperty returns IDs as strings. Use the original ID when reading, removing or reordering a property. Set-RoyalObjectCustomProperty -Id still expects a GUID. For other IDs, pass the property object to -CustomProperty.</p>
+<p>Use RoyalCredential.MfaTotpSecret in place of the deprecated RoyalCredential.MfaTotpGeneratorSecret. Existing values migrate when you open the document.</p>
+<h1 id="see-also">SEE ALSO</h1>
+<p>Use Get-Help New-RoyalObject -Examples for more examples and Get-RoyalPropertyHelp to find connection settings.</p>
 
 </article>
           </div>

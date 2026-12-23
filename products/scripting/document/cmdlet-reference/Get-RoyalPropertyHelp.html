@@ -79,10 +79,13 @@
 <p>The Get-RoyalPropertyHelp displays information about properties on RoyalObjects.</p>
 <h2 id="examples">EXAMPLES</h2>
 <h3 id="example-1">EXAMPLE 1</h3>
-<pre><code>Get-RoyalPropertyHelp -PropertyName &quot;Font&quot;
-$doc = New-RoyalDocument -Store $store -FileName doc.rtsz -Name &quot;documentname&quot;
+<pre><code>Get-RoyalPropertyHelp -ClassName RoyalRDSConnection -PropertyName RdpEngine
 </code></pre>
-<p>The variable $store is used for New-RoyalDocument cmdlet.</p>
+<p>Shows the engine options and default value for Remote Desktop connections.</p>
+<h3 id="example-2">EXAMPLE 2</h3>
+<pre><code>Get-RoyalPropertyHelp -ClassName RoyalFileTransferConnection -Category S3
+</code></pre>
+<p>Lists the Amazon S3 settings for file transfer connections, including S3Region and S3ForcePathStyle.</p>
 <h2 id="parameters">PARAMETERS</h2>
 <h3 id="-propertyname">-PropertyName</h3>
 <p>Filters the (partial) name of the property.</p>

@@ -105,19 +105,19 @@ Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-id">-Id</h3>
-<p>The id (GUID) of the custom property that should be returned.</p>
+<p>The string ID of the custom property to remove. Use the Id returned by Get-RoyalObjectCustomProperty.</p>
 <pre><code class="lang-yaml">Type: String
 Parameter Sets: ObjectAndId
 Aliases:
 
 Required: True
 Position: 1
-Default value: 00000000-0000-0000-0000-000000000000
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-customproperty">-CustomProperty</h3>
-<p>The custom property object used to set the label and value.</p>
+<p>The custom property to remove, as returned by Get-RoyalObjectCustomProperty.</p>
 <pre><code class="lang-yaml">Type: CustomProperty
 Parameter Sets: CustomProperty
 Aliases:
@@ -144,7 +144,7 @@ Accept wildcard characters: False
 <p>This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable, -InformationAction, -InformationVariable, -OutVariable, -OutBuffer, -PipelineVariable, -Verbose, -WarningAction, and -WarningVariable. For more information, see <a href="http://go.microsoft.com/fwlink/?LinkID=113216">about_CommonParameters</a>.</p>
 <h2 id="inputs">INPUTS</h2>
 <h3 id="royaldocumentpowershellroyalobjectcmdletscustomproperty">RoyalDocument.PowerShell.RoyalObjectCmdLets.CustomProperty</h3>
-<p>The custom property object used to set the label and value.</p>
+<p>The custom property to remove, as returned by Get-RoyalObjectCustomProperty.</p>
 <h2 id="outputs">OUTPUTS</h2>
 <h2 id="notes">NOTES</h2>
 <h2 id="related-links">RELATED LINKS</h2>

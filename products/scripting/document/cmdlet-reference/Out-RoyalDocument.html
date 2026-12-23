@@ -76,11 +76,16 @@
  [-WhatIf] [-Confirm] [&lt;CommonParameters&gt;]
 </code></pre>
 <h2 id="description">DESCRIPTION</h2>
-<p>This cmdlet saves a Royal TS/X document (.rtsz file)</p>
+<p>Saves a Royal TS/X document to the specified path. In RoyalDocument.PowerShell V26, -FileName is required even if the document already has a file name. The destination folder must exist.</p>
 <h2 id="examples">EXAMPLES</h2>
 <h3 id="example-1">EXAMPLE 1</h3>
-<pre><code>Out-RoyalDocument -FileName &quot;royaltsdocument.rtsz&quot; -Document $doc
+<pre><code>Out-RoyalDocument -Document $doc -FileName $doc.FileName
 </code></pre>
+<p>Saves the document to its current path.</p>
+<h3 id="example-2">EXAMPLE 2</h3>
+<pre><code>Out-RoyalDocument -Document $doc -FileName (Join-Path $HOME 'Copy.rtsz')
+</code></pre>
+<p>Saves the document under a new name and updates its FileName property.</p>
 <h2 id="parameters">PARAMETERS</h2>
 <h3 id="-document">-Document</h3>
 <p>The Royal TS/X document that will be saved to disk.</p>
@@ -95,8 +100,7 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-filename">-FileName</h3>
-<p>If specified, this parameter will be used for saving to disk.
-This will also update the $document.FileName property to the new value.</p>
+<p>The required destination path. Use the document's FileName property to save to the same location.</p>
 <pre><code class="lang-yaml">Type: String
 Parameter Sets: (All)
 Aliases:

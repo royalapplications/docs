@@ -81,7 +81,7 @@
 <h3 id="example-1">EXAMPLE 1</h3>
 <pre><code>Set-RoyalDocumentType -Document $document -Type Merge
 </code></pre>
-<p>This cmdlete only changes the RoyalDocumentType in memory - for persisting call Out-RoyalDocument.</p>
+<p>This changes the document type in memory. To save the change, use Out-RoyalDocument -Document $document -FileName $document.FileName.</p>
 <h2 id="parameters">PARAMETERS</h2>
 <h3 id="-document">-Document</h3>
 <p>The RoyalDocument of which the document type should be changed.</p>

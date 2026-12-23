@@ -169,6 +169,9 @@ The load balancing cookie that will be placed in the X.224 Connection.</p>
 <h3 id="maxreconnectattempts">MaxReconnectAttempts</h3>
 <p>Type: <code>int</code>, Default Value: <code>3</code><br>
 The number of times to try to reconnect during automatic reconnection. A value between 0 to 200 is allowed.</p>
+<h3 id="minimumtlsversion">MinimumTLSVersion</h3>
+<p>Type: <code>int</code>, Default Value: <code>0</code></p>
+<p>Minimum TLS version. Use <code>0</code> for TLS 1.0, <code>1</code> for TLS 1.1, <code>2</code> for TLS 1.2 or <code>3</code> for TLS 1.3.</p>
 <h3 id="networklevelauthentication">NetworkLevelAuthentication</h3>
 <p>Type: <code>bool</code>, Default Value: <code>true</code><br>
 If set to true, network level authentication (credsspsupport) is enabled and required. Applies to Windows Vista or later / Windows Server 2008 or later.</p>
@@ -181,6 +184,9 @@ Specifies whether the embedded Microsoft RDP ActiveX client shows the Windows cr
 <h3 id="publicmode">PublicMode</h3>
 <p>Type: <code>bool</code>, Default Value: <code>false</code><br>
 If set to true, the client control does not cache any data to the local system. Use public mode, for example, when connecting to a business server from a system in a conference center.</p>
+<h3 id="rdpengine">RdpEngine</h3>
+<p>Type: <code>int</code>, Default Value: <code>0</code></p>
+<p>Selects the RDP engine for the Microsoft Remote Desktop plugin on Windows. Use <code>0</code> for MSTSC (default) or <code>1</code> for IronRDP (Preview).</p>
 <h3 id="remoteguardmode">RemoteGuardMode</h3>
 <p>Type: <code>bool</code>, Default Value: <code>false</code><br>
 When Remote Guard Mode is enabled, credentials are not sent to the remote PC.</p>
@@ -197,8 +203,8 @@ The connection's TCP ACK timeout in seconds. Advanced setting for high latency l
 <p>Type: <code>int</code>, Default Value: <code>15</code><br>
 The connection's TCP Connect timeout in seconds. Advanced setting for high latency links. Use if you encounter timeout failures with your connection.</p>
 <h3 id="tlsencryption">TLSEncryption</h3>
-<p>Type: <code>bool</code>, Default Value: <code>false</code><br>
-If set to true transport layer security (TLS) is enabled.</p>
+<p>Type: <code>bool</code>, Default Value: <code>true</code></p>
+<p>If set to true transport layer security (TLS) is enabled.</p>
 <h3 id="usecredentialmanager">UseCredentialManager</h3>
 <p>Type: <code>bool</code>, Default Value: <code>false</code><br>
 If set to true, credentials will be added to the Windows Credential Manager instead of sending them to the server.</p>
@@ -426,6 +432,9 @@ If set to true, bandwidth changes are automatically detected.</p>
 }
 </code></pre>
 <p>Use <code>&quot;False&quot;</code> to disable the Graphics Pipeline for a connection.</p>
+<h3 id="enablegraphicspipelineavc444">EnableGraphicsPipelineAVC444</h3>
+<p>Type: <code>bool</code>, Default Value: <code>true</code></p>
+<p>Advertises AVC 444 support when the RDP Graphics Pipeline is enabled.</p>
 <h3 id="enablehardwaremode">EnableHardwareMode</h3>
 <p>Type: <code>bool</code>, Default Value: <code>false</code><br>
 If checked, hardware acceleration will be used where supported.</p>
@@ -512,6 +521,9 @@ If set to true, audio capture (the microphone) is redirected.</p>
 <h3 id="drives">Drives</h3>
 <p>Type: <code>string</code>, Default Value: <code>Empty String</code><br>
 A string representing the driveletters which should be redirected (e.g. 'CEH' for the drives C:, E: and H:). If empty, all drives are redirected if drive redirection is enabled</p>
+<h3 id="redirectcameras">RedirectCameras</h3>
+<p>Type: <code>bool</code>, Default Value: <code>false</code></p>
+<p>Redirects local cameras to the remote session when enabled.</p>
 <h3 id="redirectclipboard">RedirectClipboard</h3>
 <p>Type: <code>bool</code>, Default Value: <code>true</code><br>
 If set to true, the clipboard is shared and redirected.</p>

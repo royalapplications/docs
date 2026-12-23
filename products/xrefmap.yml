@@ -506,10 +506,10 @@ references:
   name: Install Module
   href: scripting/document/samples/index.html
 - uid: scripting_docs_samples_createconnection
-  name: Create a new Connection
+  name: Create a new connection
   href: scripting/document/samples/create-connection.html
 - uid: scripting_docs_samples_createdoc
-  name: Creating a new Document
+  name: Create a document
   href: scripting/document/samples/create-document.html
 - uid: scripting_docs_samples_createroyalmanagementendpoint
   name: Create a Royal Management Endpoint
@@ -518,7 +518,7 @@ references:
   name: Install Module
   href: scripting/document/samples/install-module.html
 - uid: scripting_docs_samples_opendoc
-  name: Open an existing Document
+  name: Open an existing document
   href: scripting/document/samples/open-document.html
 - uid: scripting_docs_samples_workingwithcredentials
   name: Working with Credentials

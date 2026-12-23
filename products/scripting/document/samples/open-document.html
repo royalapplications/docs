@@ -5,9 +5,9 @@
   <head>
     <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-      <title>Open an existing Document </title>
+      <title>Open an existing document </title>
       <meta name="viewport" content="width=device-width">
-      <meta name="title" content="Open an existing Document ">
+      <meta name="title" content="Open an existing document ">
     
     
       <link rel="shortcut icon" href="../../../favicon.ico">
@@ -67,36 +67,26 @@
         <div class="article row grid-right">
           <div class="col-md-10">
             <article class="content wrap" id="_content" data-uid="scripting_docs_samples_opendoc">
-<h1 id="open-an-existing-document">Open an existing Document</h1>
+<h1 id="open-an-existing-document">Open an existing document</h1>
 
-<pre><code class="lang-powershell" name="Main">################################################################################
-# Open a new Royal Document from the file system
-################################################################################
-import-module royaldocument.powershell
+<p>This example opens the file you saved in <a href="create-document.html">Create a Document</a>. To open a different file, change <code>$RoyalDocumentPath</code>.</p>
+<pre><code class="lang-powershell" name="Main">Import-Module RoyalDocument.PowerShell
 
-# All work with Royal Documents are handled by a store which hold references to
-# open documents
-$RoyalStore = New-RoyalStore -UserName ($env:USERDOMAIN + '\' + $env:USERNAME)
-
-# open the Royal Document
-$RoyalDocumentPath = Join-Path -Path $env:USERPROFILE -ChildPath ('Documents\' + $env:USERDOMAIN + '.rtsz')
-
-$RoyalDocument = Open-RoyalDocument -Name $env:USERDOMAIN -FileName $RoyalDocumentPath -Store $RoyalStore
+$RoyalStore = New-RoyalStore -UserName ([Environment]::UserName)
+$RoyalDocumentPath = Join-Path $HOME 'RoyalDocument-example.rtsz'
+$RoyalDocument = Open-RoyalDocument -Store $RoyalStore -FileName $RoyalDocumentPath
 </code></pre><div class="NOTE">
 <h5>Note</h5>
-<p>The RoyalStore acts a container for open documents. Features that reference
-other documents (e.g. Credentials referenced by Name or ID) are looking for
-all open documents in the store.</p>
+<p>A RoyalStore holds references to open documents. When you reference a credential by name or ID, the store searches the documents it has open.</p>
 </div>
 
-<p>So far, this document exists only in memory. In order to store it on disc,
-you need to save it:</p>
-<pre><code class="lang-powershell" name="Main"># save the Royal Document to disc and remove it from store
-Out-RoyalDocument -Document $RoyalDocument
+<p>To save changes to the same file, pass its path to <code>Out-RoyalDocument</code> with <code>-FileName</code>, then close the document.</p>
+<pre><code class="lang-powershell" name="Main"># Save to the current path before closing the document.
+Out-RoyalDocument -Document $RoyalDocument -FileName $RoyalDocument.FileName
 Close-RoyalDocument -Document $RoyalDocument
 </code></pre><div class="NOTE">
 <h5>Note</h5>
-<p>The cmdlet <code>Close-Document</code> is removing the document from the Store.</p>
+<p><code>Close-RoyalDocument</code> removes the document from the store. Save changes before closing it.</p>
 </div>
 
 </article>

@@ -79,7 +79,7 @@
 <h2 id="description">DESCRIPTION</h2>
 <p>This cmdlet creates a new (empty) Royal TS/X document in memory.</p>
 <p>Use the New-RoyalObject cmdlet to create and add more objects (folder, connections, credentials or tasks) to the document.</p>
-<p>To save the document to disk, use Out-RoyalDocument cmdlet.</p>
+<p>To save the document to disk, use Out-RoyalDocument with -FileName.</p>
 <h2 id="examples">EXAMPLES</h2>
 <h3 id="example-1">EXAMPLE 1</h3>
 <pre><code>$doc = New-RoyalDocument -Store $store -Name &quot;document name&quot; -FileName $fileName
@@ -87,19 +87,19 @@
 <p>This command only creates a new Royal TS/X document in memory.
 It does not save the document to disk until you use the Out-RoyalDocument cmdlet.</p>
 <h3 id="example-2">EXAMPLE 2</h3>
-<pre><code>$pwd = &quot;document_password&quot; | ConvertTo-SecureString -AsPlainText -Force
-$doc = New-RoyalDocument -Store $store -Name &quot;document name&quot; -FileName $fileName -Password $pwd
+<pre><code>$documentPassword = Read-Host -Prompt &quot;Document password&quot; -AsSecureString
+$doc = New-RoyalDocument -Store $store -Name &quot;document name&quot; -FileName $fileName -Password $documentPassword
 </code></pre>
 <p>This command only creates a new Royal TS/X document in memory.
 It does not save the document to disk until you use the Out-RoyalDocument cmdlet.</p>
 <h3 id="example-3">EXAMPLE 3</h3>
-<pre><code>$pwd = &quot;document_password&quot; | ConvertTo-SecureString -AsPlainText -Force
-$ldpwd = &quot;lockdown_password&quot; | ConvertTo-SecureString -AsPlainText -Force
+<pre><code>$documentPassword = Read-Host -Prompt &quot;Document password&quot; -AsSecureString
+$lockdownPassword = Read-Host -Prompt &quot;Lockdown password&quot; -AsSecureString
 
 [RoyalDocument.PowerShell.LockdownPolicy]$policy = [RoyalDocument.PowerShell.LockdownPolicy]::ReadOnly
-$policy += [RoyalDocument.PowerShell.LockdownPolicy]::HidePasswords
+$policy = $policy -bor [RoyalDocument.PowerShell.LockdownPolicy]::HidePasswords
 
-$doc = New-RoyalDocument -Store $store -Name &quot;document name&quot; -FileName $fileName -Password $pwd -LockdownPassword $ldpwd -LockdownPolicy $policy
+$doc = New-RoyalDocument -Store $store -Name &quot;document name&quot; -FileName $fileName -Password $documentPassword -LockdownPassword $lockdownPassword -LockdownPolicy $policy
 </code></pre>
 <p>This command only creates a new Royal TS/X document in memory.
 It does not save the document to disk until you use the Out-RoyalDocument cmdlet.</p>
@@ -130,7 +130,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-filename">-FileName</h3>
-<p>The file name where the document should be saved when the Out-RoyalDocument cmdlet is used.</p>
+<p>The initial path stored on the document. When saving, pass this path to Out-RoyalDocument with -FileName $doc.FileName.</p>
 <pre><code class="lang-yaml">Type: String
 Parameter Sets: (All)
 Aliases:
@@ -171,20 +171,20 @@ Accept wildcard characters: False
 <p>The document's lockdown policies.
 If not specified, no policies will be enforced.
 If specified, a LockdownPassword is required.</p>
-<p>Possible values: HidePasswords, ReadOnly, AllowPasswordsInWebPage</p>
+<p>Possible values: None, HidePasswords, ReadOnly, AllowPasswordsInWebPage</p>
 <pre><code class="lang-yaml">Type: LockdownPolicy
 Parameter Sets: (All)
 Aliases:
-Accepted values: HidePasswords, ReadOnly, AllowPasswordsInWebPage
+Accepted values: None, HidePasswords, ReadOnly, AllowPasswordsInWebPage
 
 Required: False
 Position: 5
-Default value: HidePasswords
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-interactive">-Interactive</h3>
-<p>If specified, the password will be prompted (the password parameters are ignored).</p>
+<p>Prompts for the document password and lockdown password when they are not supplied.</p>
 <pre><code class="lang-yaml">Type: SwitchParameter
 Parameter Sets: (All)
 Aliases:
@@ -239,7 +239,7 @@ Accept wildcard characters: False
 <p>The RoyalStore to which the new Royal TS/X document will be assigned.
 See also New-RoyalStore cmdlet.</p>
 <h3 id="systemmanagementautomationswitchparameter">System.Management.Automation.SwitchParameter</h3>
-<p>If specified, the password will be prompted (the password parameters are ignored).</p>
+<p>Prompts for the document password and lockdown password when they are not supplied.</p>
 <h2 id="outputs">OUTPUTS</h2>
 <h2 id="notes">NOTES</h2>
 <p>A RoyalStore object is required for this cmdlet.

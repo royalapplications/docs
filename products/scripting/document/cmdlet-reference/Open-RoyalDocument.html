@@ -80,16 +80,14 @@
 <p>This cmdlet opens an existing Royal TS/X document from the filesystem.</p>
 <h2 id="examples">EXAMPLES</h2>
 <h3 id="example-1">EXAMPLE 1</h3>
-<pre><code>$doc = Open-RoyalDocument -Store $store -FileName &quot;f:\documents\document.rtsz&quot; -Password (Read-Host -AsSecureString &quot;Password&quot;)
+<pre><code>$doc = Open-RoyalDocument -Store $store -FileName $fileName -Interactive
 </code></pre>
-<p>This command opens an existing Royal TS/X document specified in -FileName.
-If the -Interactive switch is specified, the cmdlet is asking for the password.</p>
+<p>Opens an existing document at $fileName and prompts for a password if needed.</p>
 <h3 id="example-2">EXAMPLE 2</h3>
-<pre><code>$pwd = ConvertTo-SecureString &quot;super-secure-pwd&quot; -AsPlainText -Force
-$doc = Open-RoyalDocument -Store $store -FileName &quot;f:\documents\document.rtsz&quot; -Password $pwd
+<pre><code>$documentPassword = Read-Host -Prompt &quot;Document password&quot; -AsSecureString
+$doc = Open-RoyalDocument -Store $store -FileName $fileName -Password $documentPassword
 </code></pre>
-<p>In this example, the password is passed on to the cmdlet.
-Note: we do not recommend to put passwords of your Royal TS/X documents in your scripts!</p>
+<p>Pass a SecureString to -Password when opening a password-protected document without -Interactive.</p>
 <h2 id="parameters">PARAMETERS</h2>
 <h3 id="-store">-Store</h3>
 <p>The RoyalStore to which the specified Royal TS/X document will be assigned after it has been opened.

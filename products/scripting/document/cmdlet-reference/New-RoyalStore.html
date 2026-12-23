@@ -81,9 +81,8 @@
 <h3 id="example-1">EXAMPLE 1</h3>
 <pre><code class="lang-powershell">$store = New-RoyalStore -UserName &quot;username&quot;
 $doc = New-RoyalDocument -Store $store -FileName doc.rtsz -Name &quot;documentname&quot;
-Write-Host ($row[0] + &quot; - &quot; + $row[1])
 </code></pre>
-<p>The variable $store is used for New-RoyalDocument cmdlet.</p>
+<p>The new document belongs to the store in $store.</p>
 <h3 id="example-2">EXAMPLE 2</h3>
 <pre><code class="lang-powershell"># Pipe the RoyalStore to the New-RoyalDocument cmdlet
 $doc = New-RoyalStore -UserName &quot;username&quot; | New-RoyalDocument -FileName doc.rtsz -Name &quot;documentname&quot;

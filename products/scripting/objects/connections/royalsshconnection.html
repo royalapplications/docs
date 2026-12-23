@@ -1136,6 +1136,21 @@ Specifies the number of stop bits used for the serial port communication. 0 = No
 <p>Type: <code>int</code>, Default Value: <code>15000</code><br>
 The number of milliseconds before a time-out occurs when a write operation does not finish. Default value = 15000. Min. Value = 500.</p>
 <h2 id="ssh-settings">SSH Settings</h2>
+<h3 id="opensshadditionalciphers">OpenSSHAdditionalCiphers</h3>
+<p>Type: <code>string[]</code>, Default Value: <code>new string[] { }</code></p>
+<p>Additional ciphers appended to the OpenSSH defaults.</p>
+<h3 id="opensshadditionalhostkeyalgorithms">OpenSSHAdditionalHostKeyAlgorithms</h3>
+<p>Type: <code>string[]</code>, Default Value: <code>new string[] { }</code></p>
+<p>Additional host key algorithms appended to the OpenSSH defaults.</p>
+<h3 id="opensshadditionalkexalgorithms">OpenSSHAdditionalKexAlgorithms</h3>
+<p>Type: <code>string[]</code>, Default Value: <code>new string[] { }</code></p>
+<p>Additional key exchange algorithms appended to the OpenSSH defaults.</p>
+<h3 id="opensshadditionalmacs">OpenSSHAdditionalMACs</h3>
+<p>Type: <code>string[]</code>, Default Value: <code>new string[] { }</code></p>
+<p>Additional message authentication algorithms appended to the OpenSSH defaults.</p>
+<h3 id="opensshadditionalpubkeyacceptedalgorithms">OpenSSHAdditionalPubkeyAcceptedAlgorithms</h3>
+<p>Type: <code>string[]</code>, Default Value: <code>new string[] { }</code></p>
+<p>Additional accepted public key algorithms appended to the OpenSSH defaults.</p>
 <h3 id="preferknownhostkeys">PreferKnownHostKeys</h3>
 <p>Type: <code>bool</code>, Default Value: <code>true</code><br>
 Prefer known host keys when negotiating host key algorithms.</p>

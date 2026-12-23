@@ -5,9 +5,9 @@
   <head>
     <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-      <title>Create a new Connection </title>
+      <title>Create a new connection </title>
       <meta name="viewport" content="width=device-width">
-      <meta name="title" content="Create a new Connection ">
+      <meta name="title" content="Create a new connection ">
     
     
       <link rel="shortcut icon" href="../../../favicon.ico">
@@ -67,22 +67,14 @@
         <div class="article row grid-right">
           <div class="col-md-10">
             <article class="content wrap" id="_content" data-uid="scripting_docs_samples_createconnection">
-<h1 id="create-a-new-connection">Create a new Connection</h1>
+<h1 id="create-a-new-connection">Create a new connection</h1>
 
-<pre><code class="lang-powershell" name="Main">################################################################################
-# Create a new Royal Document
-################################################################################
-import-module royaldocument.powershell
+<pre><code class="lang-powershell" name="Main">Import-Module RoyalDocument.PowerShell
 
-# All work with Royal Documents are handled by a store which hold references to
-# open documents
-$RoyalStore = New-RoyalStore -UserName ($env:USERDOMAIN + '\' + $env:USERNAME)
-
-# create the Royal Document
-$RoyalDocumentPath = Join-Path -Path $env:USERPROFILE -ChildPath ('Documents\' + $env:USERDOMAIN + '.rtsz')
-$RoyalDocument = New-RoyalDocument -Name $env:USERDOMAIN -FileName $RoyalDocumentPath -Store $RoyalStore
-</code></pre>
-<p>Create a new connection</p>
+$RoyalStore = New-RoyalStore -UserName ([Environment]::UserName)
+$RoyalDocumentPath = Join-Path $HOME 'RoyalDocument-example.rtsz'
+$RoyalDocument = New-RoyalDocument -Store $RoyalStore -Name 'Example' -FileName $RoyalDocumentPath
+</code></pre><h3 id="remote-desktop">Remote Desktop</h3>
 <pre><code class="lang-powershell"># Create a new folder for storing our demo server connection object
 $Folder = New-RoyalObject -Folder $RoyalDocument -Type RoyalFolder -Name 'RoyalDocument.PowerShell example'
 
@@ -97,9 +89,14 @@ $creator = &quot;scriptuser&quot;
 $RDS.CreatedBy = $creator
 $RDS.ModifiedBy = $creator
 </code></pre>
-<p>If you want to save this to the filesystem:</p>
-<pre><code class="lang-powershell" name="Main"># save the Royal Document to disc and remove it from store
-Out-RoyalDocument -Document $RoyalDocument
+<h3 id="proxmox-ve">Proxmox VE</h3>
+<p>Use <code>-TypeString</code> to create a <a href="../../objects/connections/royalproxmoxconnection.html">Proxmox VE management connection</a>. This class is not in the <code>-Type</code> list.</p>
+<pre><code class="lang-powershell">$proxmox = New-RoyalObject -Folder $Folder -TypeString RoyalProxmoxConnection -Name 'Proxmox VE'
+</code></pre>
+<h3 id="save-the-document">Save the document</h3>
+<p>Save the document to its current path and close it.</p>
+<pre><code class="lang-powershell" name="Main"># Save to the current path before closing the document.
+Out-RoyalDocument -Document $RoyalDocument -FileName $RoyalDocument.FileName
 Close-RoyalDocument -Document $RoyalDocument
 </code></pre>
 </article>

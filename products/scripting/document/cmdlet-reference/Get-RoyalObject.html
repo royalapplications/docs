@@ -86,7 +86,11 @@
 <h3 id="example-1">EXAMPLE 1</h3>
 <pre><code>Get-RoyalObject -Folder $doc -Type RoyalFolder -Name &quot;Fold*&quot; | Select-Object Name
 </code></pre>
-<p>This cmdlet returns all Folders from $doc that start with &quot;Fold&quot; in its Name property.</p>
+<p>Returns the folders in $doc whose names start with &quot;Fold&quot;.</p>
+<h3 id="example-2">EXAMPLE 2</h3>
+<pre><code>Get-RoyalObject -Folder $doc -Name 'Proxmox*' | Where-Object { $_.ObjectType -eq 'RoyalProxmoxConnection' }
+</code></pre>
+<p>Finds Proxmox VE connections whose names start with &quot;Proxmox&quot;. The -Type parameter does not list this class, so the script checks ObjectType after the name search.</p>
 <h2 id="parameters">PARAMETERS</h2>
 <h3 id="-folder">-Folder</h3>
 <p>The folder (or document) that is going to be searched.
@@ -102,16 +106,16 @@ Accept pipeline input: True (ByPropertyName, ByValue)
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-type">-Type</h3>
-<p>The type of objects that should be returned.</p>
-<p>Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting</p>
+<p>Limits the results to the specified type. Use -Name with a specific name or prefix to search across object types.</p>
+<p>Possible values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting</p>
 <pre><code class="lang-yaml">Type: RoyalObjectType
 Parameter Sets: TypeOrName
 Aliases:
-Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalInformation, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalAzureBastionGateway, RoyalApplicationSetting
+Accepted values: RoyalFolder, RoyalDynamicFolder, RoyalCredential, RoyalDynamicCredential, RoyalToDo, RoyalRDSConnection, RoyalVNCConnection, RoyalSSHConnection, RoyalFileTransferConnection, RoyalWebConnection, RoyalTeamViewerConnection, RoyalAppConnection, RoyalPerformanceConnection, RoyalPowerShellConnection, RoyalWindowsEventsConnection, RoyalWindowsProcessesConnection, RoyalWindowsServicesConnection, RoyalTerminalServicesConnection, RoyalHyperVConnection, RoyalVMwareConnection, RoyalManagementEndpoint, RoyalSecureGateway, RoyalRDSGateway, RoyalCommandTask, RoyalKeySequenceTask, RoyalApplicationSetting
 
 Required: False
 Position: 1
-Default value: RoyalFolder
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
@@ -153,7 +157,7 @@ Accept pipeline input: False
 Accept wildcard characters: False
 </code></pre>
 <h3 id="-id">-Id</h3>
-<p>The id (Guid) fo the object to return.</p>
+<p>The ID of the object to return, expressed as a GUID string.</p>
 <pre><code class="lang-yaml">Type: String
 Parameter Sets: ID
 Aliases:

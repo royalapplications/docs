@@ -70,16 +70,16 @@
 <h1 id="close-royalserverdocument">Close-RoyalServerDocument</h1>
 
 <h2 id="synopsis">SYNOPSIS</h2>
-<p>Close (and unload) a Royal TS/X document from the RoyalStore.</p>
+<p>Closes a Royal Server document in the local store.</p>
 <h2 id="syntax">SYNTAX</h2>
 <pre><code>Close-RoyalServerDocument [-Document] &lt;RoyalDocument&gt; [-Force] [-ProgressAction &lt;ActionPreference&gt;] [-WhatIf]
  [-Confirm] [&lt;CommonParameters&gt;]
 </code></pre>
 <h2 id="description">DESCRIPTION</h2>
-<p>This cmdlet will close (and unload) an opened Royal TS/X and removes it from the RoyalStore.</p>
+<p>Closes the local copy of a document opened with Open-RoyalServerDocument. Save any changes with Out-RoyalServerDocument before closing it.</p>
 <h2 id="examples">EXAMPLES</h2>
 <h3 id="example-1">EXAMPLE 1</h3>
-<pre><code>Close-RoyalDocument -Document $doc
+<pre><code>Close-RoyalServerDocument -Document $doc
 </code></pre>
 <p>When using -Force, the Royal TS/X document is closed even if it has unsaved changes.</p>
 <h2 id="parameters">PARAMETERS</h2>
